@@ -299,7 +299,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E015
 
 - **Línea temporal:** A.
 - **Dependencias:** [C] [[Cronologia-Detallada#E013|E013]],[[Cronologia-Detallada#E014|E014]],[[Cronologia-Detallada#E016|E016]] — oportunidad de huida.
-- **Conocen la verdad:** P se cree único superviviente y cree muerto a O; no conoce E018–E019.
+- **Conocen la verdad:** P cree muerto a O; no conoce E018–E019.
 - **Oculto al lector / revelación:** Mantener esa creencia inicial ante el lector; la verdad de O llega en Acto III (E064). C1 no resuelta por reasignación de muertes.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E016|E016]] · [[Cronologia-Detallada#E018|E018]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
