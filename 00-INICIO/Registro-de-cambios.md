@@ -45,3 +45,7 @@ Cada actualización controlada anota aquí qué se tocó, por qué y dónde est�
 ## 25/10/2026 — Fase 1 de planificación (sin modificar notas vigentes)
 
 - Creada [[10-PLANIFICACION/Fase-1-Cronologia-general-PROPUESTA]]: cronología general de 96 acontecimientos en cuatro líneas (A–D), con estado de cada uno, contradicciones (C1–C3) y lagunas (L1–L7). **PROPUESTA pendiente de aprobación**; no sustituye a `04-TRAMA/Cronologia-inicial` ni a `Actos-y-revelaciones`.
+
+## 25/10/2026 — Sincronización automática con GitHub
+
+- Servicio `systemd --user` (`sync-kaito-github.timer`, cada 2 min) que hace commit y push a `ArturoConca/HISTORIA-KAITO-DXD` (rama `main`) de los cambios permitidos por `.gitignore`. Nunca usa `--force`; ante conflictos aborta sin tocar nada. Script: `~/.local/bin/sync-kaito-github`. Registros: `journalctl --user -u sync-kaito-github`.
