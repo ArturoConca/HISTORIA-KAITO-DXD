@@ -1036,7 +1036,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E063
 - **Línea temporal:** C.
 - **Dependencias:** [T] [[Cronologia-Detallada#E062|E062]] — marco canónico posterior.
 - **Conocen la verdad:** Rizevim aparece y se nombra a Trihexa; no se deduce que los héroes conozcan la contingencia E088.
-- **Oculto al lector / revelación:** Conocer el nombre Trihexa no equivale a conocer su activación; mantener E079/D79 y E089 separados.
+- **Oculto al lector / revelación:** Conocer el nombre Trihexa no equivale a conocer su activación; el descubrimiento de la contingencia sigue reservado a E089 (D79).
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E064|E064]] · [[Cronologia-Detallada#E066|E066]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 

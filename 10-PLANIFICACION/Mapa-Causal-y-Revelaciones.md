@@ -175,7 +175,7 @@ flowchart TB
 E023 -->|O condicionado| E032
 E032 -->|rumores y firmas parecidas| E033
 E032 -->|crecen escala y frecuencia| E054
-E054 -->|acusaciones e investigación| E064
+E054 -.->|puente de investigación a prueba PENDIENTE| E064
 X04_OBJ -.->|PENDIENTE L3| E032
 E054 -.->|intención no establecida| X04_INC
     classDef p fill:#E7F0FA,stroke:#7895B2,color:#243746;
@@ -210,7 +210,7 @@ flowchart TB
     E067["E067 · Enkidu ata cuerpo y espacio; O resiste"]:::au
     X05_PRUEBA["X · Primera prueba, lugar y testigos PENDIENTES"]:::pendiente
 
-E054 -->|impulsa investigación| E064
+E054 -.->|de investigación a prueba: PENDIENTE| E064
 E064 ---|antes del duelo| E066
 E026 -->|orden de matar a P| E066
 E066 -->|amenaza extraordinaria| E067
