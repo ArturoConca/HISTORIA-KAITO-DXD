@@ -1,0 +1,12 @@
+/08-REFERENCIAS-VOLUMENES/
+/90-ARCHIVO-HISTORICO/
+/.obsidian/
+/CLAUD/
+/CLAUDE/
+
+*.pdf
+*.zip
+*.tar.gz
+*.7z
+.env
+.env.*
