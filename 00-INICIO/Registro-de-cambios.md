@@ -49,3 +49,28 @@ Cada actualización controlada anota aquí qué se tocó, por qué y dónde est�
 ## 25/10/2026 — Sincronización automática con GitHub
 
 - Servicio `systemd --user` (`sync-kaito-github.timer`, cada 2 min) que hace commit y push a `ArturoConca/HISTORIA-KAITO-DXD` (rama `main`) de los cambios permitidos por `.gitignore`. Nunca usa `--force`; ante conflictos aborta sin tocar nada. Script: `~/.local/bin/sync-kaito-github`. Registros: `journalctl --user -u sync-kaito-github`.
+
+## 27/10/2026 — Adenda LN 1 final y LN 2 (Kuoh, Asia, Riser, Rating Game)
+
+**Copia previa de los archivos tocados:** `90-ARCHIVO-HISTORICO/respaldo-pre-actualizacion-2026-10-27.tar.gz`.
+
+**Fuente:** `07-MAESTROS/HISTORIA_KAITO_DXD_ADENDA_2026-10-27_PARA_CLAUDE_OBSIDIAN_GITHUB.md` (copia literal de la adenda descargada; no editar).
+
+### Notas nuevas
+
+- [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] — registro de autoridad (sin número D): orden de sucesos, reglas, correcciones, puntos abiertos y puntos detectados R1–R6.
+- [[03-PODERES/Artefacto-de-acceso-compartido]] — ficha de sistema del accesorio prestado a Asia y del segundo objeto curativo.
+- [[02-PERSONAJES/Rias-Gremory]] y [[02-PERSONAJES/Koneko-Toujou]] — relación con P-Kaito en LN 1–2.
+
+### Notas actualizadas (texto previo conservado; se añaden secciones fechadas)
+
+- [[02-PERSONAJES/P-Kaito]], [[02-PERSONAJES/Asia-Argento]], [[02-PERSONAJES/Kuroka]].
+- [[03-PODERES/Boveda-arquitectura]] (acceso prestado, dulces y tesoros medicinales), [[03-PODERES/Boveda-costes]] (fila de portadora prestada), [[03-PODERES/Sanacion-y-limites]] (alivio parcial de Twilight Healing pasa de PROPUESTA a AU; la parte de Kuroka sigue PROPUESTA).
+- [[04-TRAMA/Cronologia-inicial]] (puntos 6–9), [[04-TRAMA/Actos-y-revelaciones]] (nota de Acto I).
+- `10-PLANIFICACION/`: anotaciones en E044–E047, E050 y C2 de [[10-PLANIFICACION/Cronologia-Detallada]]; textos y fichas de MG08–MG09 y tabla de rastreo en [[10-PLANIFICACION/Mapa-Cronologico-General]]; fila E045–E046 en [[10-PLANIFICACION/Mapa-Causal-y-Revelaciones]]; nota en [[10-PLANIFICACION/Indice-planificacion]]. **IDs E conservados; 96 filas originales sin cambios; sin IDs nuevos.** [[10-PLANIFICACION/Fase-1-Cronologia-general-PROPUESTA]] no se toca.
+- Índices: [[00 - INICIO]], [[00-INICIO/Indice-para-Claude]], [[00-INICIO/Mapa-de-consulta]], [[01-DECISIONES/Indice-decisiones]].
+
+### Pendiente (no decidido)
+
+- Lista §8 de la nota de confirmaciones (forma del accesorio y del objeto curativo, número de portales/armas, armadura, impronta, diálogos/capítulos/POV, alcance del alivio, valoración posterior del grupo Gremory).
+- R1–R6 de la misma nota: dulces y detección de portales, gestos de Asia, C2 acotado, fuerza de clase media, archivos citados que no existen, cotejo del papel canónico de Asia en el Rating Game (`Texto-Vol-02`, p. PDF 65–104).

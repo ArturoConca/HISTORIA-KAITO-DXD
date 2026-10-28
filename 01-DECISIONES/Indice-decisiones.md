@@ -9,6 +9,7 @@ tags: [decisiones, indice]
 Las notas de detalle se derivan de documentos maestros; si un encabezado engloba varias D, **leerlo como bloque**. Para D1–D42, consultar el bloque base del maestro; no existen encabezados individuales con todas las decisiones en el fichero actual.
 
 - [[01-DECISIONES/Confirmaciones-25-10-2026]] — uso mundano gratis, escala de costes, voluntad mental sin gestos, presencia/detección, dinero en Roma, máscara de combate y brazos cruzados (ampliada 25/10/2026; prevalece sobre propuestas antiguas).
+- [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] — cierre de LN 1, Kuoh (Rias/Sona, vigilancia de Koneko), primera curación pagada, visita de Riser, artefacto de acceso prestado a Asia, Rating Game sin Kaito y escena posterior; correcciones y puntos abiertos (adenda 27/10/2026; sin número D).
 - [[01-DECISIONES/D101-D103-Registro-conversacional]] — POV y muerte del O.
 
 ## Decisiones por bloque
@@ -68,3 +69,4 @@ Las notas de detalle se derivan de documentos maestros; si un encabezado engloba
 
 - [[07-MAESTROS/HISTORIA_KAITO_DXD_Actualizacion_Maestra_v6_20-10-2026]]: decisiones base 1–42 y registro v6.
 - [[07-MAESTROS/HISTORIA_KAITO_Adenda_v6_1_D98-D100_20-10-2026]]: prevalece D98–D100.
+- [[07-MAESTROS/HISTORIA_KAITO_DXD_ADENDA_2026-10-27_PARA_CLAUDE_OBSIDIAN_GITHUB]]: adenda LN 1–2 (copia literal); resumida en la nota de confirmaciones del 27/10.

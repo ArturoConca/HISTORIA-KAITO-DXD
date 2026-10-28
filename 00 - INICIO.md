@@ -17,8 +17,8 @@ tags: [historia, indice]
 - [[00-INICIO/Registro-de-cambios]] — qué se ha modificado en la bóveda y dónde está la copia previa.
 - [[01-DECISIONES/Indice-decisiones]] — hechos confirmados por el autor.
 - [[02-PERSONAJES/P-Kaito]] y [[02-PERSONAJES/O-Kaito]] — dos protagonistas diferentes.
-- [[02-PERSONAJES/Asia-Argento]] y [[02-PERSONAJES/Kuroka]] — personas y relaciones.
-- [[03-PODERES/Boveda-arquitectura]] · [[03-PODERES/Boveda-costes]] · [[03-PODERES/Combate-de-Kaito]] · [[03-PODERES/Sigilo-y-deteccion]].
+- [[02-PERSONAJES/Asia-Argento]] y [[02-PERSONAJES/Kuroka]] — personas y relaciones; [[02-PERSONAJES/Rias-Gremory]] y [[02-PERSONAJES/Koneko-Toujou]] — relación con Kaito en LN 1–2.
+- [[03-PODERES/Boveda-arquitectura]] · [[03-PODERES/Boveda-costes]] · [[03-PODERES/Combate-de-Kaito]] · [[03-PODERES/Sigilo-y-deteccion]] · [[03-PODERES/Artefacto-de-acceso-compartido]].
 - [[04-TRAMA/Cronologia-inicial]] · [[04-TRAMA/Actos-y-revelaciones]] · [[04-TRAMA/Capitulo-02-Propuesta]].
 - [[05-CANON-DXD/Asia-evidencias-LN01-LN06]] · [[05-CANON-DXD/Indice-25-volumenes]].
 - [[06-CAPITULOS/Capitulo-01-v6-BORRADOR]] — el borrador más reciente, no declarado definitivamente aprobado.
