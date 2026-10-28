@@ -43,3 +43,5 @@ Las ocho columnas originales son la base documental de estas vistas; los diagram
 ## Mantenimiento
 
 Conservar los IDs E ligados a las filas originales aunque cambie la posición narrativa. Registrar primero cualquier cambio en su fuente autorizada, revisar el índice de impacto D/E, sincronizar las vistas y comprobar enlaces, las 96 filas únicas y el renderizado de todos los bloques Mermaid. Los detalles pendientes no se convierten en AUTOR por aparecer en un diagrama.
+
+**27/10/2026:** decisiones de LN 1–2 registradas primero en [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] y después anotadas en E044–E047, E050, C2, MG08–MG09 y la tabla de conocimiento causal. Sin IDs nuevos; 96 filas originales intactas.

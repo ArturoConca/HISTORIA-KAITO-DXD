@@ -714,6 +714,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E042
 - **Dependencias:** [T] [[Cronologia-Detallada#E043|E043]],[[Cronologia-Detallada#E045|E045]] — después del encuentro y antes del ritual (D56).
 - **Conocen la verdad:** P sospecha peligro; Asia conoce la oferta y decide rechazarla. Ninguno recibe una profecía.
 - **Oculto al lector / revelación:** Indicios que maneja P PENDIENTES; no atribuirle conocimiento exacto del ritual futuro.
+- **Actualización AUTOR 27/10/2026:** confirma el rechazo como elección propia de Asia; no reescribirlo como estupidez o lavado de cerebro. P llega a Kuoh siguiendo una pista sobre la capacidad curativa de Asia. Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §2.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E043|E043]] · [[Cronologia-Detallada#E045|E045]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -729,6 +730,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E043
 - **Dependencias:** [T] [[Cronologia-Detallada#E044|E044]] — conserva el desenlace canónico tras el rechazo (D86).
 - **Conocen la verdad:** Participantes presencian los hechos; alcance posterior entre personajes PENDIENTE.
 - **Oculto al lector / revelación:** Páginas del ritual y reencarnación PENDIENTES; no se revela la supervivencia de O.
+- **Actualización AUTOR 27/10/2026:** P llega **después** de la intervención de Rias y constata que Asia vive; encuentro tenso con el grupo Gremory (puñetazo de Issei detenido; guantelete frente a Kiba, ajustable). A continuación, sin ID E propio: Rias–Sona sin resultados, vigilancia de Koneko, dulces de la Bóveda, olor tenue de Kuroka y primera curación pagada con un tesoro (pasos 1–3 de la adenda). **Conocen:** Rias/Sona solo el nombre de pila; nada del laboratorio. Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §1–4.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E044|E044]] · [[Cronologia-Detallada#E046|E046]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -744,6 +746,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E044
 - **Dependencias:** [T] [[Cronologia-Detallada#E045|E045]] — LN 2 tras LN 1.
 - **Conocen la verdad:** Participantes del arco conocen el conflicto; papel y conocimiento de P PENDIENTES.
 - **Oculto al lector / revelación:** No inferir intervención de P de su presencia en la novela.
+- **Actualización AUTOR 27/10/2026 — papel de P fijado:** presencia la visita de Riser al club (canon: Vol. 2, p. PDF 29–35) y habla solo tras su marcha; presta a Asia el [[../03-PODERES/Artefacto-de-acceso-compartido|artefacto de acceso compartido]]; **no** asiste al Rating Game ni lo observa; Asia contribuye con coste y heridas; Issei sigue decisivo. Después: reprimenda, recuperación del artefacto y objeto curativo distinto (pasos 4–7). La celda «papel de P PENDIENTE» se conserva como fila original; lo pendiente ahora es solo lo de la lista §8 de la fuente. Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §4–6.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045|E045]] · [[Cronologia-Detallada#E047|E047]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -759,6 +762,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045
 - **Dependencias:** [T] [[Cronologia-Detallada#E048|E048]] — el encargo es anterior a Kokabiel; primer encuentro PENDIENTE (C2).
 - **Conocen la verdad:** P y Kuroka conocen el encargo; Koneko y Rias no.
 - **Oculto al lector / revelación:** Cómo se conocieron y compatibilidad con LN 5 PENDIENTES; no resolver C2 con escena inventada.
+- **Actualización AUTOR 27/10/2026:** la promesa de velar por Shirone ya existe **antes del final de LN 1**, y P visita discretamente a Kuroka entre LN 1 y LN 2. Esto acota la ventana de esta fila («antes de LN 3») sin contradecirla. Primer encuentro y encaje con LN 5 siguen PENDIENTES (C2). Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §2–3, R3.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E048|E048]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -804,6 +808,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E048
 - **Dependencias:** — Proceso de Actos I–II; secuencia de escenas no fijada.
 - **Conocen la verdad:** Koneko e Issei conocen su acercamiento a P; el encargo de E047 sigue siendo secreto según la fuente.
 - **Oculto al lector / revelación:** No dar por revelado el vínculo con Kuroka; desarrollo fino PENDIENTE.
+- **Actualización AUTOR 27/10/2026:** el proceso arranca con la vigilancia que Rias encarga a Koneko tras LN 1; los dulces son tesoros de la Bóveda; aceptarlos no la hace ingenua ni abandona la misión. Percibe un olor felino casi imperceptible sin identificar a Kuroka. Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §3; [[../02-PERSONAJES/Koneko-Toujou]].
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E049|E049]] · [[Cronologia-Detallada#E051|E051]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -1532,7 +1537,7 @@ No se reparan las filas para hacerlas coherentes. Véase el desarrollo original 
 | Clave original | Problema y acontecimientos afectados | Tratamiento de esta vista |
 |---|---|---|
 | C1 | Muertes atribuidas a P en el dossier frente a fuga sin matar: E017, E030, E057. | Se conserva la fuga sin matar por precedencia; mover las muertes a los rescates sigue siendo PROPUESTA, no solución adoptada. |
-| C2 | Encargo de Kuroka antes de LN 3 frente al debut ante Koneko en LN 5: E034, E047, E048, E053. | Primer encuentro, conocimiento de Koneko y encaje canónico PENDIENTES. |
+| C2 | Encargo de Kuroka antes de LN 3 frente al debut ante Koneko en LN 5: E034, E047, E048, E053. | Primer encuentro, conocimiento de Koneko y encaje canónico PENDIENTES. **27/10/2026 (autor):** promesa ya existente antes del final de LN 1; Koneko no la conoce y solo percibe un olor tenue. Primer encuentro y encaje con LN 5 siguen PENDIENTES. |
 | C3 | Rizevim quiere matar a P pero conversa/manipula: E026, E066, E070, E073, E084. | La explicación por riesgo de Enkidu sigue siendo PROPUESTA. |
 | L1 | Proyecto, catálogo, instalaciones, responsables y financiación: E001–E003, E006, E011, E022, E030. | No se completa el lore. |
 | L2 | Conocimiento de fugitivo y expedientes: E019–E021, E026, E033, E039, E064. | Distribución de información PENDIENTE. |
@@ -1549,3 +1554,5 @@ No se reparan las filas para hacerlas coherentes. Véase el desarrollo original 
 ## Mantenimiento y comprobación
 
 Los ocho valores por fila se copiaron de la fuente sin cambios. Si cambia una decisión, consultar el índice de rastreo del mapa general, buscar su D y los E afectados en ambos mapas y volver a contrastar con la fuente. No actualizar una representación como si bastara para aprobar cambios de continuidad. Esta vista registra **96 IDs únicos, 12 etapas y 96 filas originales**, sin añadir acontecimientos.
+
+**27/10/2026:** anotaciones «Actualización AUTOR» en E044, E045, E046, E047, E050 y en C2, a partir de [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]. Los sucesos nuevos de LN 1–2 se registran dentro de E045/E046, **sin IDs nuevos**; las filas originales no cambian.

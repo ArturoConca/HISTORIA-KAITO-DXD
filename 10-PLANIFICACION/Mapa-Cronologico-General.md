@@ -298,7 +298,7 @@ E037 --> E038
 
 ## MG08 — Acto I: Roma, Kuoh y Asia
 
-E040 es PROPUESTA; el motivo de la presencia y demora de P en E042 sigue PENDIENTE. P sospecha riesgo para Asia, sin conocer el futuro.
+E040 es PROPUESTA; el motivo de la presencia y demora de P en E042 sigue PENDIENTE. P sospecha riesgo para Asia, sin conocer el futuro. **27/10/2026 (autor):** tras E045, P llega después de Rias; encuentro con el grupo Gremory, vigilancia de Koneko y primera curación (anotado en E045, sin IDs nuevos).
 
 ```mermaid
 flowchart TB
@@ -332,13 +332,15 @@ E044 --> E045
 
 **Acontecimientos:** [[Cronologia-Detallada#E039|E039]] · [[Cronologia-Detallada#E040|E040]] · [[Cronologia-Detallada#E041|E041]] · [[Cronologia-Detallada#E042|E042]] · [[Cronologia-Detallada#E043|E043]] · [[Cronologia-Detallada#E044|E044]] · [[Cronologia-Detallada#E045|E045]].
 
-**Fichas:** [[../02-PERSONAJES/P-Kaito]] · [[../02-PERSONAJES/Asia-Argento]] · [[../04-TRAMA/Capitulo-02-Propuesta]].
+**Fichas:** [[../02-PERSONAJES/P-Kaito]] · [[../02-PERSONAJES/Asia-Argento]] · [[../04-TRAMA/Capitulo-02-Propuesta]] · [[../02-PERSONAJES/Rias-Gremory]].
+
+**Decisiones:** [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
 
 **Fuente:** [[Fase-1-Cronologia-general-PROPUESTA#Era 4 — Acto I · LN 1–3]].
 
 ## MG09 — Acto I y transición: vínculos
 
-E049–E050 atraviesan I–II; E051 solo debe estar sembrado antes de IV. Las uniones sin flecha no fijan su orden. C2: primer encuentro de P/Kuroka y compatibilidad con LN 5 PENDIENTES.
+E049–E050 atraviesan I–II; E051 solo debe estar sembrado antes de IV. Las uniones sin flecha no fijan su orden. C2: primer encuentro de P/Kuroka y compatibilidad con LN 5 PENDIENTES. **27/10/2026 (autor):** en E046 P presencia la visita de Riser, presta el artefacto a Asia y **no** asiste al Rating Game; la promesa a Kuroka (E047) ya existe antes del final de LN 1; E050 arranca con la vigilancia de Koneko.
 
 ```mermaid
 flowchart TB
@@ -367,7 +369,9 @@ E050 --- E051
 
 **Acontecimientos:** [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E047|E047]] · [[Cronologia-Detallada#E048|E048]] · [[Cronologia-Detallada#E049|E049]] · [[Cronologia-Detallada#E050|E050]] · [[Cronologia-Detallada#E051|E051]].
 
-**Fichas:** [[../02-PERSONAJES/Kuroka]] · [[../02-PERSONAJES/P-Kaito]].
+**Fichas:** [[../02-PERSONAJES/Kuroka]] · [[../02-PERSONAJES/P-Kaito]] · [[../02-PERSONAJES/Rias-Gremory]] · [[../02-PERSONAJES/Koneko-Toujou]] · [[../03-PODERES/Artefacto-de-acceso-compartido]].
+
+**Decisiones:** [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
 
 **Fuente:** [[Fase-1-Cronologia-general-PROPUESTA#Era 4 — Acto I · LN 1–3]].
 
@@ -683,8 +687,9 @@ Esta tabla es un índice de impacto, no una nueva decisión. Se verificaron las 
 | [[../01-DECISIONES/D80-Great-Red-abre-cierra-por-s-mismo-la-segunda-brecha|D80]] | [[Cronologia-Detallada#E091|E091]] · [[Cronologia-Detallada#E092|E092]] | MG16 | [[Mapa-Causal-y-Revelaciones#MC09 — Ea y resolución de Trihexa|MC09]] |
 | [[../01-DECISIONES/D93-Enkidu-apariciones-excepcionales-SIN-algoritmo-conocido|D93]] | [[Cronologia-Detallada#E015|E015]] · [[Cronologia-Detallada#E025|E025]] · [[Cronologia-Detallada#E067|E067]] · [[Cronologia-Detallada#E096|E096]] | MG03, MG06, MG12, MG17 | [[Mapa-Causal-y-Revelaciones#MC10 — Pérdida del acceso y playa|MC10]] |
 | [[../01-DECISIONES/D99-Kuroka-y-P-Kaito-ven-juntos-la-despedida-en-la-playa|D99]] | [[Cronologia-Detallada#E096|E096]] | MG17 | [[Mapa-Causal-y-Revelaciones#MC10 — Pérdida del acceso y playa|MC10]] |
+| [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2|Conf. 27/10]] (sin D) | [[Cronologia-Detallada#E044|E044]] · [[Cronologia-Detallada#E045|E045]] · [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E047|E047]] · [[Cronologia-Detallada#E050|E050]] | MG08, MG09 | [[Mapa-Causal-y-Revelaciones#Control del conocimiento y de las revelaciones|Control del conocimiento]] |
 
-Para C1–C3 y L1–L7: [[Cronologia-Detallada#Problemas heredados que siguen abiertos]]. MC01/MC03 conservan los vacíos del proyecto y de los expedientes. Las confirmaciones sin D se consultan como [[../01-DECISIONES/Confirmaciones-25-10-2026]], sin asignarles una numeración nueva.
+Para C1–C3 y L1–L7: [[Cronologia-Detallada#Problemas heredados que siguen abiertos]]. MC01/MC03 conservan los vacíos del proyecto y de los expedientes. Las confirmaciones sin D se consultan como [[../01-DECISIONES/Confirmaciones-25-10-2026]] y [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]], sin asignarles una numeración nueva.
 
 ## Regla de mantenimiento
 

@@ -14,6 +14,8 @@ tags: [poder, boveda]
 - **Portales por pensamiento/voluntad, sin gestos**: no necesita mover los brazos ni señalar objetivos; puede combatir con los brazos cruzados ([[01-DECISIONES/Confirmaciones-25-10-2026]]).
 - **Inactiva no se nota; activa sí puede notarse:** sin portales abiertos Kaito pasa por humano corriente; abrir portales produce una manifestación sobrenatural potencialmente detectable (AU — AUTOR, 25/10/2026).
 - La Bóveda es **inerte** y no tiene voz personal. La aparición excepcional de Enkidu no autoriza a describir todo el sistema como consciente.
+- **[AU — AUTOR, 27/10/2026] Acceso prestado:** un objeto pequeño puede prestar a otra persona (Asia, LN 2) una capacidad **limitada** de portales: armas C/B, armadura parcial, sin Ea ni Enkidu. La portadora **paga** el coste. La pseudopersonalidad arrogante no implica conciencia de la Bóveda. Ver [[03-PODERES/Artefacto-de-acceso-compartido]].
+- **[AU — AUTOR, 27/10/2026]** La Bóveda contiene dulces excepcionales y numerosos tesoros medicinales (adaptación AU). Los medicinales curan heridas comunes, no el deterioro espiritual de Kaito.
 - Extracción de bienes comunes: [[03-PODERES/Boveda-costes]].
 - Firmas y vigilancia: [[03-PODERES/Sigilo-y-deteccion]].
 

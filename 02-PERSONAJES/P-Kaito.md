@@ -15,7 +15,21 @@ tags: [personaje, kaito]
 - **Combate:** [[03-PODERES/Combate-de-Kaito]]. Portales por voluntad, tolerancia excepcional al dolor, sonrisas/ironía/provocación como distracción (no constantes, no copia de Deadpool), brazos cruzados que el rival lee como desprecio y que a veces estabilizan temblores o pérdida de sensibilidad; doble sentido revelado gradualmente. Aguantar dolor ≠ evitar lesión.
 - **Dinero en Roma:** ya lleva dinero/recursos mundanos; no abre portales para conseguir monedas.
 - **Motivación inicial:** investigar a Asia por su poder; no considerar su curación garantizada. Viajar a Kuoh siguiendo indicios sobre ángeles caídos.
-- **Relaciones:** Asia es querida amiga, no romance; Kuroka es romance central progresivo y tiene agencia; Issei conserva protagonismo y eventos propios de DxD.
+- **Relaciones:** Asia es querida amiga, no romance; Kuroka es romance central progresivo y tiene agencia; Issei conserva protagonismo y eventos propios de DxD. Rias: [[02-PERSONAJES/Rias-Gremory]]; Koneko: [[02-PERSONAJES/Koneko-Toujou]].
+
+## LN 1 final y LN 2 — [AU — AUTOR, 27/10/2026]
+
+Detalle y matices en [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
+
+- **Fuerza:** sin divinidad ni gran aura perceptible; fuerza física ≈ **demonio de clase media**, distinta del poder (y del coste) de las armas de la Bóveda. Detiene sin esfuerzo un puñetazo de Issei. **[ABIERTO]** Guantelete dorado en el brazo izquierdo frente a Sword Birth: coreografía ajustable.
+- **Carácter:** orgulloso, irónico, relativamente reservado; inspirado en la realeza de Gilgamesh, **no** copia literal. Ternura discreta con gatos y Asia, humor seco con Koneko. No se vuelve sociable de golpe ni cuenta su pasado por conveniencia.
+- **Kuoh:** promesa previa a **Kuroka** de velar por Shirone; sospecha que Koneko lo es. Disfruta lo que se le negó (paseos, agua, gatos, comida). Visita discretamente a Kuroka.
+- **Curación:** Twilight Healing le da alivio parcial; **no** repara su conexión con la Bóveda. Paga la primera sesión con un tesoro: **sin deuda**. Tiene muchos tesoros curativos, inútiles para su deterioro espiritual.
+- **Riser:** se queda en el club, escucha todo, ignora a Riser (ni insulto ni reto) y, cuando se va, ironiza ante Rias sobre su falta de libertad.
+- **Libertad y ayuda:** cree que la libertad se conquista con decisiones propias y teme crear dependencia. Es una **proyección** de su biografía, no una moraleja cierta; Rias puede rebatirla y Kaito quedarse sin respuesta. Coherente con su arco futuro de aprender a pedir ayuda.
+- **Artefacto para Asia:** se lo presta conociendo su función; subestima su compatibilidad. **No** asiste al Rating Game. Después lo recupera y le da un objeto curativo distinto ([[03-PODERES/Artefacto-de-acceso-compartido]]).
+- **P-Kaito ≠ O-Kaito:** nadie los confunde como identidad pública del mismo ser; no anticipar el arco del original.
+
 - **Futuro:** rescata supervivientes, enfrenta al verdadero O-Kaito y aprende a pedir ayuda. Decisiones de final en [[01-DECISIONES/Indice-decisiones]].
 
-**Fuente:** `07-MAESTROS/HISTORIA_V1_Dossier_Maestro_Para_Claude.md`, actualización maestra v6, decisiones recientes del autor ([[01-DECISIONES/Confirmaciones-25-10-2026]]). Verificar conflictos por versión.
+**Fuente:** `07-MAESTROS/HISTORIA_V1_Dossier_Maestro_Para_Claude.md`, actualización maestra v6, decisiones recientes del autor ([[01-DECISIONES/Confirmaciones-25-10-2026]], [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]). Verificar conflictos por versión.

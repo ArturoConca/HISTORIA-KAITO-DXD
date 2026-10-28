@@ -17,6 +17,8 @@ tags: [cronologia, estructura]
 | V — La tentación (~81–93) | Rizevim, separación/reconciliación, rescate | O retira autoridad de control por decisión propia |
 | VI — La decisión (~94–113) | O conoce libertad; Agreas; Trihexa; playa | Herida de O; transferencia voluntaria; despedida; epílogo |
 
+**Acto I, LN 1–2 (autor, 27/10/2026):** encuentro con el grupo Gremory, vigilancia de Koneko, primera curación y arco de Riser con el artefacto prestado a Asia; Kaito ausente del Rating Game. Ver [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
+
 **Puntos fijos del autor:** D96 canal de control de Euclid; D97 Agreas; D98 desintegración dorada por disolución estructural; D99 Kuroka y P ven despedida juntos; D100 nada material queda. La transferencia no provoca la muerte de O. El propósito moral es que todos puedan decidir su destino.
 
 Fuente de escaleta: `07-MAESTROS/HISTORIA_KAITO_Desarrollo_Editorial_v6_20-10-2026.md` y `...v6_1_Adenda...`.

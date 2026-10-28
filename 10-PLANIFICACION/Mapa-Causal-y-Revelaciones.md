@@ -442,6 +442,7 @@ D65: extinguir el vínculo detiene la fuente del deterioro y deja daño acumulad
 | E017–E021: cráter | P cree muerto a O; Azazel ignora los dos portadores; agentes/Rizevim recogen a O. | Informante, expedientes y distribución entre facciones PENDIENTES (L2). |
 | E026: segundo acceso | Euclid y Rizevim saben que existe y limita caudal. | Cómo lo detectan PENDIENTE; no atribuirles el diseño original del proyecto. |
 | E032/E054: ataques | Facciones ven firmas similares y sospechan de P. | Sospecha no es prueba de autoría; propósito de misiones PENDIENTE (L3). |
+| E045–E046: Kuoh y Riser (autor, 27/10/2026) | Rias y Sona buscan a «Kaito» sin hallar nada verificable; Koneko percibe un olor felino tenue sin identificarlo; P conoce el Rating Game solo por relato posterior. | Rias/Sona no descubren laboratorio, expedientes ni los dos Kaito; Koneko ignora la promesa a Kuroka; ante Rias no se explica la Bóveda («mi problema no se arregla con un collar»). Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]. |
 | E064: Acto III | P obtiene primera evidencia de O vivo. | Prueba, difusión entre facciones y momento preciso de exposición al lector PENDIENTES (L4). |
 | E066–E067: duelo | P ve a O; Euclid encuentra bloqueo espacial; O resiste. | P no comprende por ello la súplica, el canal entero ni todos los planes de Rizevim. |
 | E079: liberación | O y aliados rompen el control cooperando. | No cura todos los reflejos ni concede conocimiento de la contingencia. |
