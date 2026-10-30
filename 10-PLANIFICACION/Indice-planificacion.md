@@ -47,3 +47,5 @@ Conservar los IDs E ligados a las filas originales aunque cambie la posición na
 **27/10/2026:** decisiones de LN 1–2 registradas primero en [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] y después anotadas en E044–E047, E050, C2, MG08–MG09 y la tabla de conocimiento causal. Sin IDs nuevos; 96 filas originales intactas.
 
 **29/10/2026:** decisiones de LN 2 (ausencia y regreso de P, omakes, grabación reservada por Sirzechs, estado de Asia) registradas en [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] y anotadas en E046–E047, MG09, la tabla de rastreo y la tabla de conocimiento causal. Sin IDs nuevos; 96 filas originales intactas.
+
+**30/10/2026:** trama paralela de LN 2 registrada en [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] y anotada en E046, E047, E049, E057, C2, MG09, la tabla de rastreo y la tabla de conocimiento causal. Sin IDs nuevos; 96 filas originales intactas.

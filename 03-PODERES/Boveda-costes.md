@@ -23,4 +23,6 @@ tags: [poder, costes]
 
 **[AU — AUTOR]** Uso extraordinario de la Bóveda daña cuerpo y espíritu; no imponer una tabla rígida de HP ni un límite exacto de años sin que lo apruebe el autor.
 
+**[AUTOR APROBADO 30/10]** En la incursión de LN 2, las armas comunes y los tesoros de peso bajo o moderado no muestran agravamiento espiritual, temblores, sangrado ni colapso; después puede descansar apoyado en un árbol. Eso **no** significa coste cero para cualquier arma: el coste serio se reserva para usos repetidos o extraordinarios de armas legendarias y propiedades conceptuales exigentes, como Gáe Bolg. Fuente: [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
+
 Relaciones: [[03-PODERES/Combate-de-Kaito]], [[03-PODERES/Sanacion-y-limites]]. Fuente previa Dossier y `HISTORIA_KAITO_Desarrollo_Editorial_v5_20-10-2026` más confirmación conversacional.

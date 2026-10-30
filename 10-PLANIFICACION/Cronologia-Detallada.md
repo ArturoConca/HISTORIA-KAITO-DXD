@@ -754,6 +754,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E044
   - **Regreso de P:** tras la liberación de Rias (propuesta: al día siguiente). Asia está prácticamente recuperada. Reprimenda por coste mal explicado. Retirada del artefacto y objeto de energía y descanso.
   - **Conocen:** testigos en directo y Maou del omake ven la anomalía, sin identificar fuente ni prestador. Sona y Azazel ven solo la versión pública editada (LN5 p. 155, 58).
   - **Sin IDs nuevos.** Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]].
+- **Actualización AUTOR 30/10/2026 (prevalece sobre «misión [ABIERTO]» del punto anterior):** la noche del Game, P y Kuroka rescatan a **ocho de diez** niños registrados, **sin interferencia** con el acceso de Asia. Sakuma muere por el colapso de su ritual; Kuroka neutraliza a tres aprendices (destino ambiguo); P destruye el cuaderno; dos niños siguen desaparecidos. Antes del regreso, Hirano es ejecutado y Morita pasa a coordinar la red bajo supervisión. P pospone la sesión para que Asia descanse. El resultado del Game y el vídeo reservado no cambian. **Sin IDs nuevos.** Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045|E045]] · [[Cronologia-Detallada#E047|E047]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -771,6 +772,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045
 - **Oculto al lector / revelación:** Cómo se conocieron y compatibilidad con LN 5 PENDIENTES; no resolver C2 con escena inventada.
 - **Actualización AUTOR 27/10/2026:** la promesa de velar por Shirone ya existe **antes del final de LN 1**, y P visita discretamente a Kuroka entre LN 1 y LN 2. Esto acota la ventana de esta fila («antes de LN 3») sin contradecirla. Primer encuentro y encaje con LN 5 siguen PENDIENTES (C2). Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §2–3, R3.
 - **Actualización AUTOR 29/10/2026 (dirección, no suceso):** durante la ausencia de P en el arco de Riser puede haber una conversación breve con Kuroka sobre la promesa y su ausencia de Kuoh. Contenido y momento [ABIERTO]; C2 sigue PENDIENTE. Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] §7.
+- **Actualización AUTOR 30/10/2026 (amplía la anterior):** Kuroka se cruza con P por el camino, pregunta por Shirone, visita a la niña, le pregunta espontáneamente por la envidia y ayuda voluntariamente en la incursión. La promesa es comprobar el bienestar de Shirone en términos generales. C2 sigue PENDIENTE. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E048|E048]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -801,6 +803,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E047
 - **Dependencias:** [T] [[Cronologia-Detallada#E047|E047]] — ya se conocen; abarca Actos I–II sin secuencia fina fijada.
 - **Conocen la verdad:** Kuroka advierte cansancio; P comparte recuerdos breves. No se establece que le cuente todo el laboratorio.
 - **Oculto al lector / revelación:** Información biográfica que recibe Kuroka en cada escena PENDIENTE.
+- **Actualización AUTOR 30/10/2026:** hasta el final de la trama paralela de LN 2, Kuroka **no** conoce los experimentos, el vínculo anómalo con la Bóveda ni el pronóstico. Sus «recuerdos breves» no pueden revelarlo. Puede percibir melancolía sin inferir el secreto. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E048|E048]] · [[Cronologia-Detallada#E050|E050]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -926,6 +929,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E055
 - **Dependencias:** [T] [[Cronologia-Detallada#E056|E056]] — Issei ya derrotó a Diodora.
 - **Conocen la verdad:** P conoce su acto; alcance de testigos limitado a lo documentado en E058.
 - **Oculto al lector / revelación:** Divergencia explícita respecto a Shalba como ejecutor canónico; no borrar ese contraste.
+- **Actualización AUTOR 30/10/2026:** ya **no** es la primera ejecución deliberada mostrada al lector: lo es la de Hirano en LN 2. Conserva su intensidad propia. La fila original no cambia. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §6.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E056|E056]] · [[Cronologia-Detallada#E058|E058]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -1545,7 +1549,7 @@ No se reparan las filas para hacerlas coherentes. Véase el desarrollo original 
 | Clave original | Problema y acontecimientos afectados | Tratamiento de esta vista |
 |---|---|---|
 | C1 | Muertes atribuidas a P en el dossier frente a fuga sin matar: E017, E030, E057. | Se conserva la fuga sin matar por precedencia; mover las muertes a los rescates sigue siendo PROPUESTA, no solución adoptada. |
-| C2 | Encargo de Kuroka antes de LN 3 frente al debut ante Koneko en LN 5: E034, E047, E048, E053. | Primer encuentro, conocimiento de Koneko y encaje canónico PENDIENTES. **27/10/2026 (autor):** promesa ya existente antes del final de LN 1; Koneko no la conoce y solo percibe un olor tenue. Primer encuentro y encaje con LN 5 siguen PENDIENTES. |
+| C2 | Encargo de Kuroka antes de LN 3 frente al debut ante Koneko en LN 5: E034, E047, E048, E053. | Primer encuentro, conocimiento de Koneko y encaje canónico PENDIENTES. **27/10/2026 (autor):** promesa ya existente antes del final de LN 1; Koneko no la conoce y solo percibe un olor tenue. Primer encuentro y encaje con LN 5 siguen PENDIENTES. **30/10/2026 (autor):** la trama paralela de LN 2 presupone que ya se conocen y **no** resuelve C2. |
 | C3 | Rizevim quiere matar a P pero conversa/manipula: E026, E066, E070, E073, E084. | La explicación por riesgo de Enkidu sigue siendo PROPUESTA. |
 | L1 | Proyecto, catálogo, instalaciones, responsables y financiación: E001–E003, E006, E011, E022, E030. | No se completa el lore. |
 | L2 | Conocimiento de fugitivo y expedientes: E019–E021, E026, E033, E039, E064. | Distribución de información PENDIENTE. |
@@ -1566,3 +1570,5 @@ Los ocho valores por fila se copiaron de la fuente sin cambios. Si cambia una de
 **27/10/2026:** anotaciones «Actualización AUTOR» en E044, E045, E046, E047, E050 y en C2, a partir de [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]. Los sucesos nuevos de LN 1–2 se registran dentro de E045/E046, **sin IDs nuevos**; las filas originales no cambian.
 
 **29/10/2026:** anotaciones «Actualización AUTOR 29/10/2026» en E046 y E047, a partir de [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]]. Sin IDs nuevos; 96 filas originales intactas.
+
+**30/10/2026:** anotaciones «Actualización AUTOR 30/10/2026» en E046, E047, E049, E057 y en C2, a partir de [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]. Sin IDs nuevos; 96 filas originales intactas.

@@ -33,11 +33,25 @@ Detalle y matices en [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
 
 Fuente: [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]].
 
-- **Ausencia:** no participa, no presencia y no supervisa el Game. Pasa unos doce días **fuera de Kuoh** con asuntos propios. Dirección aceptada, **no sucesos cerrados**: una pista médica sobre su deterioro (sin cura milagrosa ni gran laboratorio nuevo), una conversación breve con Kuroka sobre la promesa de proteger a Shirone y momentos de vida cotidiana. **[ABIERTO]** Destino, fuente de la pista, duración real y si nota resonancia cuando Asia usa el artefacto.
-- **Regreso:** vuelve **después** de que Issei derrota a Riser (propuesta temporal: al día siguiente). Viene a pedir otra sesión de Twilight Healing y puede posponerla por preocuparse por Asia. Puede llegar **más deteriorado** tras la falta de sesiones; grado **[ABIERTO]**, sin empeoramiento súbito.
+- **Ausencia:** no participa, no presencia y no supervisa el Game. Pasa unos doce días **fuera de Kuoh** con asuntos propios. Los hechos de esa ausencia los fija la sección siguiente. **[ABIERTO]** Motivo exacto, geografía, calendario y duración real. La pista médica del 29/10 queda **en suspenso** ([[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §5).
+- **Regreso:** vuelve **después** de que Issei derrota a Riser (propuesta temporal: al día siguiente). Viene con intención de recibir otra sesión de Twilight Healing y, **[30/10]**, la pospone para que Asia descanse. Puede llegar **más deteriorado** tras la falta de sesiones; grado **[ABIERTO]**, sin empeoramiento súbito.
 - **Disculpa:** descubre cuánto usó Asia el artefacto y reconoce haber subestimado su voluntad y compatibilidad. Frase de guía: «Subestimé tu fuerza, Asia Argento». Lo retira y le da un segundo objeto distinto (energía y descanso) como disculpa indirecta, no como pago.
 - **Contradicción deliberada:** llega tarde al asesinato de Issei, a la muerte de Asia, y no asiste al Game, mientras critica la oportunidad de Rias. Es una grieta de carácter, no un argumento sin respuesta. Rias, ya libre gracias a la ayuda de Issei, puede desafiarlo.
 - **P-Kaito ≠ O-Kaito:** nadie los confunde como identidad pública del mismo ser; no anticipar el arco del original.
+
+## LN 2: trama paralela — [AUTOR APROBADO 30/10]
+
+Fuente: [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]. Sin aprobar: [[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]].
+
+- **Partida:** algo molesto por que le pidan ayuda por ser poderoso, no enfadado con Asia. No le agrada Rias. Presta el acceso por consideración y porque Asia le cae bien, aunque no lo admita.
+- **Niña superviviente:** lo llama hermano mayor. Con ella es orgulloso y alegre con naturalidad, ni grandilocuente ni sentimental. Hay marco de la puerta y lápiz.
+- **Envidia:** ante la pregunta espontánea de Kuroka, calla, sigue andando y anuncia que debe ir a un lugar peligroso.
+- **Incursión:** la misma noche del Game, con Kuroka, usando peso conceptual bajo o moderado, sin Ea ni Enkidu. Sin agravamiento espiritual, temblores, sangrado ni colapso; como mucho, descansa apoyado en un árbol. El uso simultáneo de Asia no le quita portales.
+- **Resultado:** rescatan a ocho de diez niños registrados. Los otros dos siguen desaparecidos, sin confirmar su muerte ni su supervivencia, y él mantiene una búsqueda discreta. Sakuma muere por el colapso de su ritual, no a manos de Kaito.
+- **Cuaderno:** lo destruye, aunque pudiera servirle. No extrae teoría, diagnóstico ni cura.
+- **Hirano:** su **primera ejecución deliberada mostrada al lector**, por entregar a niños bajo su protección. Es rápida y sin violencia gráfica gratuita. Termina en «—Hay que limpiar la casa.». La frase **no** confirma muertes futuras.
+- **Red:** la financia con tesoros y colaboradores humanos remunerados. No gestiona adopciones. Vínculo sobre todo contractual, nacido de traiciones sufridas en sus primeros años libre. Morita coordina bajo supervisión: respeto gradual, no confianza ciega. Hay más adultos honestos de lo que él supone.
+- **Secreto:** Kuroka aún no sabe de los experimentos, de su vínculo anómalo con la Bóveda ni de su pronóstico.
 
 - **Futuro:** rescata supervivientes, enfrenta al verdadero O-Kaito y aprende a pedir ayuda. Decisiones de final en [[01-DECISIONES/Indice-decisiones]].
 

@@ -27,6 +27,11 @@ Fuente: [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] �
 - **[LÍMITE]** La reserva no borra la memoria de los testigos en directo, ni testimonios ni rumores. Filtraciones: **[ABIERTO — RIESGO]**. Sirzechs y Ajuka registran una **anomalía**, sin identificar la Bóveda ni a P-Kaito. Azazel ve solo la versión editada; su primera alusión significativa sigue en LN 4. Rizevim y Euclid no reciben el íntegro; que reconozcan la firma es una amenaza potencial **[ABIERTO]**.
 - **[LÍMITE]** Un artefacto activo es detectable como cualquier portal, pero no existe una firma universal que identifique al prestador.
 
+## Incursión de LN 2 — [AUTOR APROBADO 30/10]
+
+- Sigue vigente que abrir portales es potencialmente detectable. La incursión coincide con el Game, pero **no** se ha decidido que alguien relacione ambos sucesos. Cómo se evita o qué se registra queda **[ABIERTO]** ([[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]]).
+- La identidad de Kuroka no se revela a Rias, a Koneko ni a adultos humanos.
+
 ## Hipótesis coherentes / NO canon DxD probado
 
 - **[PROPUESTA · PENDIENTE de cotejo LN]** El Vaticano dispone de defensa sobrenatural alrededor de instalaciones cruciales; no dar por hecho un campo de detección sobre cada calle de Roma sin fuente. Si se afirma algo como canon, citar volumen y página PDF ([[05-CANON-DXD/Jerarquia-de-fuentes]]); si no, marcarlo como adaptación propia.

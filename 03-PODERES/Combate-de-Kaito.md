@@ -20,4 +20,6 @@ tags: [poder, combate, kaito]
 
 **Revelación narrativa posterior:** Kuroka puede reconocer que no descruza brazos porque ya no puede moverlos bien, sin conocer automáticamente todas las reglas del sistema. **[PROPUESTA ESCÉNICA]**, no escena aprobada.
 
+**[AUTOR APROBADO 30/10]** Incursión de LN 2: control y precisión con peso bajo o moderado, sin Ea ni Enkidu, y sin nuevos poderes para resolver el ritual de Sakuma ([[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]).
+
 Consulta también [[03-PODERES/Boveda-costes]], [[03-PODERES/Sigilo-y-deteccion]].

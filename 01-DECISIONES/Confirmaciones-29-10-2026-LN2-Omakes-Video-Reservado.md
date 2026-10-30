@@ -7,6 +7,16 @@ fuente_base: "~/Descargas/HISTORIA_KAITO_DXD_ACTUALIZACION_APROBADA_LN2_OMAKES_2
 
 # Confirmaciones del autor — 29/10/2026 (LN 2, omakes y grabación reservada)
 
+> [!warning] Parcialmente superada el 30/10/2026
+> [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] **prevalece** en estos puntos, que aquí se conservan como registro histórico:
+> - §7 «conversación breve» con Kuroka: su participación en la ausencia es mayor.
+> - §7 «Eje: una pista médica»: **en suspenso**, sin sustituto aprobado.
+> - §7 y §10.1 misión de Kaito: hechos fijados; motivo exacto, geografía y calendario siguen abiertos.
+> - §6 «puede posponer»: Kaito **pospone** la sesión para que Asia descanse.
+> - §7 resonancia: solo como percepción, sin fallo, retraso ni culpa.
+>
+> El resto de esta nota sigue vigente, incluido el secreto del vídeo reservado.
+
 **Fuente:** documento de integración aprobado por el autor el 29/10/2026 (`~/Descargas/HISTORIA_KAITO_DXD_ACTUALIZACION_APROBADA_LN2_OMAKES_2026-10-29.md`). Se elaboró tras dos informes críticos de Claude (`~/Descargas/INFORME-CRITICO-KAITO-LN1-LN2-CLAUDE.md` y `~/Descargas/INFORME-SEGUNDA-RONDA-KAITO-LN2-OMAKES.md`) y la revisión del autor con ChatGPT. Los informes son **fuentes de análisis**: sus propuestas solo valen aquí si el autor las aprobó.
 
 **Sin número D.** Por la [[00-INICIO/Politica-de-continuidad]], esta nota **prevalece** sobre [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] **solo** en estos asuntos: estado de Asia tras el Game, forma narrativa, grabación reservada, reprimenda de Rias y reglas en principio del accesorio. El resto de la nota del 27/10 sigue vigente.

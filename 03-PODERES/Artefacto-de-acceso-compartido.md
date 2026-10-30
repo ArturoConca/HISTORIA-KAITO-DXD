@@ -12,6 +12,7 @@ tags: [poder, boveda, asia, LN2]
 
 - Objeto pequeño y portable que presta a **Asia** una capacidad **limitada** del sistema de portales de P-Kaito.
 - **[AU — AUTOR, 29/10]** Es una **delegación temporal y limitada del acceso de P-Kaito**, **no** un tercer portador independiente. Está sujeto al caudal compartido P/O ([[01-DECISIONES/D43-Caudal-operativo-compartido-no-bloqueo-del-protagonista|D43]], [[01-DECISIONES/D72-Caudal-interferencia-resonancia-y-amplificaci-n-opcional-de-Ea|D72]]), al coste de la Bóveda y a la posible detección de portales activos.
+- **[AUTOR APROBADO 30/10]** Asia y Kaito pueden usar portales la misma noche **sin interferencia**: ninguno se retrasa, debilita o reduce por ese uso. **No existe un límite numérico** repartido entre ambos. El caudal compartido se conserva en los términos anteriores, sin nuevas restricciones. Fuente: [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §1.
 - **[ABIERTO]** Forma (pulsera, brazalete, collar, pendiente, anillo…), nombre propio, procedencia material, duración y topes cuantitativos. **No** fijar «pulsera» por inercia. Usar «artefacto de acceso compartido» o «accesorio de la Bóveda».
 - Es distinto del **tesoro de pago** de la primera curación y del **segundo objeto curativo** (ver abajo).
 
@@ -48,7 +49,7 @@ tags: [poder, boveda, asia, LN2]
 - **[APROBADO EN PRINCIPIO, 29/10]** **Inactivo no filtra energía** durante los días de recuperación. Si alguna regla lo contradijera, marcarlo pendiente en lugar de imponerlo.
 - **[ABIERTO]** **Custodia entre el Game y el regreso** de Kaito (Rias o Asia, cerrado), método exacto de revocación, firma reconocible por terceros y posible vínculo con [[01-DECISIONES/D94-P-elimina-conexiones-incompletas-con-B-veda-tratamientos|D94]].
 - **[PENDIENTE]** Grayfia convivió con Asia durante la convalecencia de Issei (LN2 p. 105, TDS): si pudo observar el accesorio. No atribuirle conocimiento total.
-- **[ABIERTO]** Si Kaito nota alguna resonancia cuando Asia lo activa a distancia. En todo caso **no** observa ni controla el combate.
+- **[ABIERTO, acotado 30/10]** Si Kaito nota alguna resonancia cuando Asia lo activa a distancia. Sería solo percepción, sin fallo, retraso ni culpa. En todo caso **no** observa ni controla el combate.
 
 ## Exposición en el Rating Game
 
@@ -75,6 +76,7 @@ tags: [poder, boveda, asia, LN2]
 - **[AU — AUTOR]** Kaito tiene **muchos tesoros medicinales**: sirven para heridas comunes, **no** para su deterioro espiritual.
 - **[AU — AUTOR, 29/10]** Le da a Asia **otro objeto distinto** como **disculpa indirecta**. Función aceptada: ayuda a **recuperar energía y descansar gradualmente** y alivia molestias físicas leves. Cierre posible (guía): «Para ti, no para curar a nadie».
 - **[LÍMITE]** No cura al instante heridas del alma, no repone energía de combate ilimitada y no resuelve el deterioro de Kaito. **No** es pago de deuda: la primera curación ya se pagó con otro tesoro.
+- **[AUTOR APROBADO 30/10]** Se mantiene: es un objeto de recuperación gradual, distinto del préstamo, y Kaito pospone su sesión para que Asia descanse.
 - **[ABIERTO]** Forma (collar, anillo…) y capacidades cuantitativas.
 
 Relacionado: [[03-PODERES/Sanacion-y-limites]] · [[02-PERSONAJES/Asia-Argento]] · [[02-PERSONAJES/P-Kaito]] · [[03-PODERES/Ea-y-Enkidu]] · [[04-TRAMA/Omakes-LN2-Esquemas]].

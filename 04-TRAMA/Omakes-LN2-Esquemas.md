@@ -11,6 +11,8 @@ tags: [omake, LN2, asia, sirzechs, ajuka, serafall, falbium]
 
 **Ubicación:** al cierre de **capítulos distintos**, por decidir **[ABIERTO]**. No sustituyen un resumen serio, dentro de los capítulos principales, de que Rias perdió el Game y de que Issei la liberó después.
 
+**[AUTOR APROBADO 30/10 · LÍMITE]** La incursión ocurre la misma noche del Game, pero los omakes no cambian: la coincidencia es solo **contraste narrativo**, sin efecto sobre los portales de Asia ni de Kaito ([[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]).
+
 ## Omake 1 — «La pequeña reina dorada»
 
 | Elemento | Estado |

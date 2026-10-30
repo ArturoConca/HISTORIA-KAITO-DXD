@@ -14,6 +14,7 @@ Ficha creada el 27/10/2026 a partir de [[01-DECISIONES/Confirmaciones-27-10-2026
 - **[AU — AUTOR]** Kaito le deja **dulces excepcionales de la Bóveda**, quizá con notas sarcásticas. Aceptarlos no la vuelve ingenua ni le hace abandonar la misión. Humor seco por parte de Kaito.
 - **[AU — AUTOR]** Percibe, por sus sentidos de Nekoshou, un olor felino **casi imperceptible** cuando Kaito vuelve de ver a Kuroka: familiaridad incómoda y curiosidad. **No** identifica a Kuroka ni descubre la relación.
 - **[LÍMITE]** Interludio breve; no subtrama. No adelantar la confrontación con Kuroka en el Inframundo.
+- **[AUTOR APROBADO 30/10 · LÍMITE]** La promesa es comprobar su bienestar en términos generales: Kaito **no** es su guardaespaldas permanente ni le impide combatir. Kuroka no se revela ante ella antes del momento canónico. El trayecto de Kaito con Kuroka en LN 2 **no** cambia que no la identifique por el olor ([[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]).
 - **[AUTOR, previo]** La aceptación de Kaito es gradual (dulces), en parte gracias a Issei ([[10-PLANIFICACION/Cronologia-Detallada#E050|E050]]).
 
 Relacionado: [[02-PERSONAJES/Kuroka]] · [[02-PERSONAJES/P-Kaito]] · [[02-PERSONAJES/Rias-Gremory]].

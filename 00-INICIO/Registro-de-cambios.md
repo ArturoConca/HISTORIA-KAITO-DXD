@@ -105,3 +105,27 @@ Cada actualización controlada anota aquí qué se tocó, por qué y dónde est�
 ### Pendiente (no decidido)
 
 - Lista §10 de la nota del 29/10: misión de Kaito durante su ausencia, método de edición del vídeo y filtraciones, custodia del artefacto y última activación, parámetros del cierre y revocación, causa de la impronta, grado de deterioro de Kaito, qué vio Grayfia, preguntas de la familia Gremory, y diálogos, capítulos y POV.
+
+## 30/10/2026 — LN 2: trama paralela de Kaito y Kuroka
+
+**Copia previa:** commit `f02ae4a` de Git. No se tocó `90-ARCHIVO-HISTORICO/`.
+
+**Fuente:** `~/Descargas/HISTORIA_KAITO_DECISIONES_AUTOR_TRAMA_PARALELA_30-10-2026.md` (fuera de la bóveda). El informe de Claude de la misma fecha es análisis no aprobado.
+
+### Notas nuevas
+
+- [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]: registro de autoridad (sin número D). Prevalece sobre la del 29/10 en lo que corrige.
+- [[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]]: secuencia aprobada, propuestas sin aprobar e ideas retiradas.
+
+### Notas actualizadas
+
+- [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]]: **solo** un aviso de supersesión al principio.
+- [[02-PERSONAJES/P-Kaito]], [[02-PERSONAJES/Kuroka]], [[02-PERSONAJES/Asia-Argento]], [[02-PERSONAJES/Koneko-Toujou]] y [[02-PERSONAJES/Rias-Gremory]].
+- [[03-PODERES/Artefacto-de-acceso-compartido]], [[03-PODERES/Boveda-arquitectura]], [[03-PODERES/Boveda-costes]], [[03-PODERES/Combate-de-Kaito]], [[03-PODERES/Sigilo-y-deteccion]] y [[03-PODERES/Sanacion-y-limites]].
+- [[04-TRAMA/Cronologia-inicial]], [[04-TRAMA/Actos-y-revelaciones]] y [[04-TRAMA/Omakes-LN2-Esquemas]].
+- `10-PLANIFICACION/`: E046, E047, E049, E057, C2 y nota de mantenimiento de [[10-PLANIFICACION/Cronologia-Detallada]]; MG09 y rastreo de [[10-PLANIFICACION/Mapa-Cronologico-General]]; fila de conocimiento en [[10-PLANIFICACION/Mapa-Causal-y-Revelaciones]]; nota en [[10-PLANIFICACION/Indice-planificacion]]. **IDs E conservados; 96 filas originales sin cambios; sin IDs nuevos.**
+- Índices: [[00 - INICIO]], [[00-INICIO/Indice-para-Claude]], [[00-INICIO/Mapa-de-consulta]], [[01-DECISIONES/Indice-decisiones]].
+
+### Pendiente (no decidido)
+
+- [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §7 y las cuestiones abiertas de [[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]].
