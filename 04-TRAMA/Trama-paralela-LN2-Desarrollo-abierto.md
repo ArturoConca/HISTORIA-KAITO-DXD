@@ -13,7 +13,7 @@ tags: [LN2, kaito, kuroka, propuesta, red-de-proteccion]
 
 El orden es el que fijan las decisiones. Las fechas y la división en capítulos siguen **[ABIERTO]**.
 
-1. Kaito presta el acceso a Asia, algo molesto y sin enfadarse con ella, y se marcha. **[AUTOR APROBADO 30/10]**
+1. Kaito presta el acceso a Asia, algo molesto y sin enfadarse con ella, y sale a realizar **la ronda**: visitas habituales a hogares y centros que financia. Las irregularidades que encuentra llevan a Hirano y al enclave. **[AUTOR APROBADO 30/10]**
 2. Kuroka se cruza con él por el camino y pregunta por Shirone. Ella coquetea y él responde frío o irónico. **[AUTOR APROBADO 30/10]**
 3. Visitan a la niña, que vive feliz con su familia humana. Hay marco de la puerta, lápiz y negociación por una revisión menor. Ella lo llama hermano mayor y lo defiende de Kuroka. **[AUTOR APROBADO 30/10]**
 4. Kuroka pregunta, sin pacto previo, si siente envidia. Él calla, sigue andando y anuncia que debe ir a un lugar peligroso. **[AUTOR APROBADO 30/10]**
@@ -21,15 +21,15 @@ El orden es el que fijan las decisiones. Las fechas y la división en capítulos
 6. La extracción se interrumpe y los niños quedan libres. Son ocho de los diez registrados. **[AUTOR APROBADO 30/10]**
 7. Kuroka neutraliza a los tres aprendices, con destino ambiguo. Sakuma muere por el colapso de su ritual. **[AUTOR APROBADO 30/10]**
 8. Kaito destruye el cuaderno. Tras el esfuerzo, como mucho, descansa apoyado en un árbol. **[AUTOR APROBADO 30/10]**
-9. Queda acreditada la culpa de Hirano. Kaito lo ejecuta y la escena termina en «—Hay que limpiar la casa.». **[AUTOR APROBADO 30/10]**
+9. Queda acreditada la culpa de Hirano. Kaito lo ejecuta **con Kuroka presente**, que lo ha acompañado hasta aquí. La escena termina en «—Hay que limpiar la casa.». **[AUTOR APROBADO 30/10]**
 10. Morita acepta coordinar la red, con sueldo y supervisión. La búsqueda de los dos niños continúa. **[AUTOR APROBADO 30/10]**
 11. Kaito regresa después de la victoria de Issei, con intención de recibir la sesión. Reconoce la fuerza de Asia, retira el acceso, le da el segundo objeto y pospone la sesión para que descanse. **[AUTOR APROBADO 30/10]**
 
-**Los pasos 5 a 10 solo tienen fijado su contenido.** En particular, el orden relativo de 8, 9 y 10 no está decidido.
+**Los pasos 5 a 10 solo tienen fijado su contenido.** El orden propuesto y la división en capítulos están en [[04-TRAMA/Escaleta-Volumen-2]].
 
 ## Ventana de Hirano y posición de Kuroka
 
-**[PROPUESTA recomendada]** La ejecución ocurre después del rescate y antes del regreso a Kuoh, cuando los registros ya prueban la culpa, y **Kuroka no está presente**. Actuar antes podría alertar al enclave y poner en riesgo a los niños. Si Kuroka se marcha antes, se evita exponerla ante adultos humanos y se reduce el rastro que Koneko podría notar. **[ABIERTO]** Decisión final del autor. La adenda permite su presencia si se justifica.
+**[AUTOR APROBADO 30/10]** La ejecución ocurre tras obtener pruebas suficientes, con Kuroka presente. **[PROPUESTA]** Después del rescate y antes del regreso a Kuoh, para no alertar al enclave.
 
 ## Propuestas vivas, sin aprobar
 
@@ -37,9 +37,9 @@ Se pueden usar para seguir desarrollando, pero **no** como hechos:
 
 | Tema | Idea |
 |---|---|
-| Motivo del viaje | La «ronda» de comprobación en persona de niños y cuentas |
+| Ronda (aprobado el motivo, no estos detalles) | Frecuencia, ruta y presentación como becario del fondo |
 | Pista inicial | Cartas de Morita con respuestas que dejan de parecer del niño; folleto escolar en la nevera |
-| Niña | Nombre y edad; un intento previo de medirla que ella rechazó; familia y pastelería |
+| Niña | Nombre y edad; familia y pastelería. Se desaconseja el intento previo de medirla: choca con la prohibición de una amenaza médica |
 | Niños | Sayo, su cuenta de las noches y la dirección postal; Ren |
 | Enclave | Escuela rural, cinco adultos, cosecha cada 28 días |
 | Reglas | Barrera antisobrenatural, hilos espirituales, herramienta de corte, aislamiento mágico del valle. **Ninguna puede introducir un poder nuevo ni una regla universal** |
@@ -62,14 +62,15 @@ Se pueden usar para seguir desarrollando, pero **no** como hechos:
 | Kaito pospone la sesión por la sombra de Sakuma o por ver a Asia como fuente de vida | Pospone para que ella descanse |
 | Hirano acaba ante la policía; Kaito paga su última factura | Hirano es ejecutado |
 | Morita en el puesto sin auditoría | Sigue supervisada |
+| Kaito actúa solo contra Hirano | Kuroka está presente |
 | Sakuma como ejecución en pantalla; Diodora como primera ejecución | Muere por su ritual; la primera es Hirano |
 
 ## Cuestiones abiertas
 
-- Motivo exacto del viaje, geografía y calendario.
+- Geografía y calendario.
 - Cómo interrumpen la extracción sin poderes nuevos.
 - Cómo gestionan la posible detección de portales: abrirlos es detectable, y hay un riesgo si se relaciona con la anomalía del Game. Sin decidir.
-- Duración de la compañía de Kuroka. Si se prolonga, cuidar el «rastro tenue» que Koneko puede percibir.
+- Cuándo se separa Kuroka de Kaito tras Hirano, sin narrarlo en esa secuencia. Cuidar el «rastro tenue» que Koneko puede percibir.
 - Qué sabe Kuroka de lo visible de la Bóveda. C2 sigue pendiente.
 - Lista completa en [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §7.
 

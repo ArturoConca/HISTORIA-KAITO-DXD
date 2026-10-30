@@ -129,3 +129,13 @@ Cada actualización controlada anota aquí qué se tocó, por qué y dónde est�
 ### Pendiente (no decidido)
 
 - [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §7 y las cuestiones abiertas de [[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]].
+
+## 30/10/2026 — Segunda ronda: la ronda, Kuroka ante Hirano y escaleta
+
+**Copia previa:** commit `c73ea80` de Git.
+
+**Fuente:** decisiones A y B del autor, posteriores a ese commit. Registradas en [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §8.
+
+- **Nota nueva:** [[04-TRAMA/Escaleta-Volumen-2]], propuesta editorial completa del volumen 2.
+- **Actualizadas:** [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]], [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] (aviso), [[01-DECISIONES/Indice-decisiones]], [[04-TRAMA/Trama-paralela-LN2-Desarrollo-abierto]], [[02-PERSONAJES/P-Kaito]], [[02-PERSONAJES/Kuroka]], [[04-TRAMA/Cronologia-inicial]], [[10-PLANIFICACION/Cronologia-Detallada]] (E046, E047), [[10-PLANIFICACION/Mapa-Cronologico-General]], [[10-PLANIFICACION/Mapa-Causal-y-Revelaciones]], [[10-PLANIFICACION/Indice-planificacion]] e índices de inicio. **Sin IDs nuevos.**
+- **Pendiente:** lista «Asuntos para revisión del autor» de [[04-TRAMA/Escaleta-Volumen-2]].

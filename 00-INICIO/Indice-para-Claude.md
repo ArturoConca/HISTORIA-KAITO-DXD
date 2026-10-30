@@ -12,7 +12,7 @@ tags: [indice, ia]
 - Bóveda: [[03-PODERES/Boveda-arquitectura]], [[03-PODERES/Boveda-costes]], [[03-PODERES/Combate-de-Kaito]], [[03-PODERES/Sigilo-y-deteccion]], [[03-PODERES/Ea-y-Enkidu]].
 - Asia: [[02-PERSONAJES/Asia-Argento]], [[05-CANON-DXD/Asia-evidencias-LN01-LN06]]. Kuroka: [[02-PERSONAJES/Kuroka]]. Rias: [[02-PERSONAJES/Rias-Gremory]]. Koneko: [[02-PERSONAJES/Koneko-Toujou]].
 - Accesorio prestado a Asia y objeto curativo: [[03-PODERES/Artefacto-de-acceso-compartido]].
-- Acto I: [[04-TRAMA/Cronologia-inicial]], [[04-TRAMA/Capitulo-02-Propuesta]]. Omakes de LN 2 (esquemas, no prosa): [[04-TRAMA/Omakes-LN2-Esquemas]].
+- Acto I: [[04-TRAMA/Cronologia-inicial]], [[04-TRAMA/Capitulo-02-Propuesta]]. Omakes de LN 2 (esquemas, no prosa): [[04-TRAMA/Omakes-LN2-Esquemas]]. Escaleta propuesta del volumen 2: [[04-TRAMA/Escaleta-Volumen-2]].
 - Prosa actual: [[06-CAPITULOS/Capitulo-01-v6-BORRADOR]], todavía no declarado definitivo.
 - Material original para contraste: `07-MAESTROS/` contiene las fuentes largas; `90-ARCHIVO-HISTORICO/` contiene versiones antiguas (no prevalecen).
 - 25 novelas fan traducidas: [[05-CANON-DXD/Indice-25-volumenes]]; opcionalmente buscar texto del volumen dentro de `08-REFERENCIAS-VOLUMENES/` tras importar el paquete de textos.

@@ -11,7 +11,7 @@ fuente_base: "~/Descargas/HISTORIA_KAITO_DXD_ACTUALIZACION_APROBADA_LN2_OMAKES_2
 > [[01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] **prevalece** en estos puntos, que aquí se conservan como registro histórico:
 > - §7 «conversación breve» con Kuroka: su participación en la ausencia es mayor.
 > - §7 «Eje: una pista médica»: **en suspenso**, sin sustituto aprobado.
-> - §7 y §10.1 misión de Kaito: hechos fijados; motivo exacto, geografía y calendario siguen abiertos.
+> - §7 y §10.1 misión de Kaito: hechos fijados y motivo aprobado (la ronda); geografía y calendario siguen abiertos.
 > - §6 «puede posponer»: Kaito **pospone** la sesión para que Asia descanse.
 > - §7 resonancia: solo como percepción, sin fallo, retraso ni culpa.
 >

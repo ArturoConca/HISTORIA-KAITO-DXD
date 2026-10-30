@@ -755,6 +755,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E044
   - **Conocen:** testigos en directo y Maou del omake ven la anomalía, sin identificar fuente ni prestador. Sona y Azazel ven solo la versión pública editada (LN5 p. 155, 58).
   - **Sin IDs nuevos.** Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]].
 - **Actualización AUTOR 30/10/2026 (prevalece sobre «misión [ABIERTO]» del punto anterior):** la noche del Game, P y Kuroka rescatan a **ocho de diez** niños registrados, **sin interferencia** con el acceso de Asia. Sakuma muere por el colapso de su ritual; Kuroka neutraliza a tres aprendices (destino ambiguo); P destruye el cuaderno; dos niños siguen desaparecidos. Antes del regreso, Hirano es ejecutado y Morita pasa a coordinar la red bajo supervisión. P pospone la sesión para que Asia descanse. El resultado del Game y el vídeo reservado no cambian. **Sin IDs nuevos.** Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
+- **Actualización AUTOR 30/10/2026 (tras `c73ea80`):** el motivo del viaje es **la ronda**. La ejecución de Hirano ocurre tras pruebas suficientes y con Kuroka presente. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §8.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045|E045]] · [[Cronologia-Detallada#E047|E047]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -773,6 +774,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045
 - **Actualización AUTOR 27/10/2026:** la promesa de velar por Shirone ya existe **antes del final de LN 1**, y P visita discretamente a Kuroka entre LN 1 y LN 2. Esto acota la ventana de esta fila («antes de LN 3») sin contradecirla. Primer encuentro y encaje con LN 5 siguen PENDIENTES (C2). Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §2–3, R3.
 - **Actualización AUTOR 29/10/2026 (dirección, no suceso):** durante la ausencia de P en el arco de Riser puede haber una conversación breve con Kuroka sobre la promesa y su ausencia de Kuoh. Contenido y momento [ABIERTO]; C2 sigue PENDIENTE. Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] §7.
 - **Actualización AUTOR 30/10/2026 (amplía la anterior):** Kuroka se cruza con P por el camino, pregunta por Shirone, visita a la niña, le pregunta espontáneamente por la envidia y ayuda voluntariamente en la incursión. La promesa es comprobar el bienestar de Shirone en términos generales. C2 sigue PENDIENTE. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]].
+- **Actualización AUTOR 30/10/2026 (tras `c73ea80`):** Kuroka acompaña a P hasta la ejecución de Hirano y la presencia. Fuente: [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §8.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E048|E048]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -1572,3 +1574,5 @@ Los ocho valores por fila se copiaron de la fuente sin cambios. Si cambia una de
 **29/10/2026:** anotaciones «Actualización AUTOR 29/10/2026» en E046 y E047, a partir de [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]]. Sin IDs nuevos; 96 filas originales intactas.
 
 **30/10/2026:** anotaciones «Actualización AUTOR 30/10/2026» en E046, E047, E049, E057 y en C2, a partir de [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]]. Sin IDs nuevos; 96 filas originales intactas.
+
+**30/10/2026 (segunda ronda):** E046 y E047 anotadas con la ronda y la presencia de Kuroka ante Hirano, a partir de [[../01-DECISIONES/Confirmaciones-30-10-2026-LN2-Trama-Paralela]] §8. Sin IDs nuevos; 96 filas originales intactas.
