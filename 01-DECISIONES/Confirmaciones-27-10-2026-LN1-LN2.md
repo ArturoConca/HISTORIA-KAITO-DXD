@@ -7,6 +7,19 @@ fuente_base: "07-MAESTROS/HISTORIA_KAITO_DXD_ADENDA_2026-10-27_PARA_CLAUDE_OBSID
 
 # Confirmaciones del autor — 27/10/2026 (LN 1 final → LN 2)
 
+> [!warning] Parcialmente superada el 29/10/2026
+> [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] **prevalece** en estos puntos, que aquí se conservan solo como registro histórico:
+> - Estado de Asia tras el Game. «Termina herida / algo malherida y se cura a sí misma» (§1.6, §5, §7) pasa a **agotamiento temporal y heridas menores recuperables**; al regreso de Kaito está prácticamente recuperada.
+> - «Ver a Asia curándose sus heridas» (§6) deja de valer.
+> - El objeto curativo pasa a ayudar a **recuperar energía y descanso**.
+> - Reprimenda de Rias: por **coste mal explicado y riesgo subestimado**. Rias autorizó el uso básico.
+> - Último «campesino»: al activarse accidentalmente o durante la retirada.
+> - Forma narrativa: el Game no se narra completo; hay **dos omakes**.
+> - Sirzechs ve la anomalía y **reserva la grabación**; ya no rige «no alertar a Sirzechs» en ese sentido.
+> - R6 queda **cotejado**.
+>
+> El resto de esta nota sigue vigente.
+
 Fuente íntegra: `07-MAESTROS/HISTORIA_KAITO_DXD_ADENDA_2026-10-27_PARA_CLAUDE_OBSIDIAN_GITHUB.md` (copia literal de la adenda; no editar). Estas decisiones **no reciben número D**: no inventar numeración. Por la [[00-INICIO/Politica-de-continuidad]], prevalecen sobre propuestas y borradores anteriores en los asuntos que tratan, **sin convertirse en canon DxD ni Fate**.
 
 **Etiquetas usadas aquí:** **[AU — AUTOR]** decisión confirmada · **[ANCLA DXD]** suceso canónico que se conserva (citado en traducción fan TDS) · **[LÍMITE]** prohibición expresa · **[ABIERTO]** detalle sin decidir (ver lista final). Los diálogos de la adenda son **guía de tono, no texto definitivo**.

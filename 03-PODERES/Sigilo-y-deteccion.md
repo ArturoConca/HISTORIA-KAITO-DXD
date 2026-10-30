@@ -18,6 +18,15 @@ Fuente de las reglas de autor: [[01-DECISIONES/Confirmaciones-25-10-2026]].
 - **Antes [PROPUESTA], aprobado 25/10/2026:** abrir portales produce una manifestación sobrenatural potencialmente detectable.
 - No tiene invisibilidad mágica perfecta ni borra automáticamente todos los rastros.
 
+## Rating Game de Riser y grabación reservada — [AU — AUTOR, 29/10/2026]
+
+Fuente: [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] §2.
+
+- **[ANCLA DXD · TDS]** El Game lo ven en directo las dos casas y Sirzechs (LN2 p. 66). Existe un **vídeo público** del Game contra Phenex que más tarde ven Rias, Azazel y Sona (LN5 p. 118, 58, 155).
+- **[AU — AUTOR]** Sirzechs **reserva** las imágenes más reveladoras de los portales y la armadura de Asia: la copia pública omite, sustituye o presenta como incidencia **solo ese segmento** (método **[ABIERTO]**). Sirzechs y Ajuka custodian el registro íntegro; Grayfia, como posible depositaria técnica.
+- **[LÍMITE]** La reserva no borra la memoria de los testigos en directo, ni testimonios ni rumores. Filtraciones: **[ABIERTO — RIESGO]**. Sirzechs y Ajuka registran una **anomalía**, sin identificar la Bóveda ni a P-Kaito. Azazel ve solo la versión editada; su primera alusión significativa sigue en LN 4. Rizevim y Euclid no reciben el íntegro; que reconozcan la firma es una amenaza potencial **[ABIERTO]**.
+- **[LÍMITE]** Un artefacto activo es detectable como cualquier portal, pero no existe una firma universal que identifique al prestador.
+
 ## Hipótesis coherentes / NO canon DxD probado
 
 - **[PROPUESTA · PENDIENTE de cotejo LN]** El Vaticano dispone de defensa sobrenatural alrededor de instalaciones cruciales; no dar por hecho un campo de detección sobre cada calle de Roma sin fuente. Si se afirma algo como canon, citar volumen y página PDF ([[05-CANON-DXD/Jerarquia-de-fuentes]]); si no, marcarlo como adaptación propia.

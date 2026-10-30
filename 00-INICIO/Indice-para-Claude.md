@@ -7,12 +7,12 @@ tags: [indice, ia]
 # Índice corto para IA (puede subirse a Claude Project)
 
 - Regla fundamental: **no cargar todos los archivos**. Buscar títulos por tema y leer solamente los relevantes.
-- Estado de decisiones: [[01-DECISIONES/Indice-decisiones]]; nuevas reglas de Kaito: [[01-DECISIONES/Confirmaciones-25-10-2026]]; cierre de LN 1 y arco de Riser (LN 2): [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
+- Estado de decisiones: [[01-DECISIONES/Indice-decisiones]]; nuevas reglas de Kaito: [[01-DECISIONES/Confirmaciones-25-10-2026]]; cierre de LN 1 y arco de Riser (LN 2): [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]], corregida en parte por [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] (Rating Game sin narrar, omakes, grabación reservada, regreso de Kaito).
 - P-Kaito: [[02-PERSONAJES/P-Kaito]]. O-Kaito: [[02-PERSONAJES/O-Kaito]]. **No confundirlos.**
 - Bóveda: [[03-PODERES/Boveda-arquitectura]], [[03-PODERES/Boveda-costes]], [[03-PODERES/Combate-de-Kaito]], [[03-PODERES/Sigilo-y-deteccion]], [[03-PODERES/Ea-y-Enkidu]].
 - Asia: [[02-PERSONAJES/Asia-Argento]], [[05-CANON-DXD/Asia-evidencias-LN01-LN06]]. Kuroka: [[02-PERSONAJES/Kuroka]]. Rias: [[02-PERSONAJES/Rias-Gremory]]. Koneko: [[02-PERSONAJES/Koneko-Toujou]].
 - Accesorio prestado a Asia y objeto curativo: [[03-PODERES/Artefacto-de-acceso-compartido]].
-- Acto I: [[04-TRAMA/Cronologia-inicial]], [[04-TRAMA/Capitulo-02-Propuesta]].
+- Acto I: [[04-TRAMA/Cronologia-inicial]], [[04-TRAMA/Capitulo-02-Propuesta]]. Omakes de LN 2 (esquemas, no prosa): [[04-TRAMA/Omakes-LN2-Esquemas]].
 - Prosa actual: [[06-CAPITULOS/Capitulo-01-v6-BORRADOR]], todavía no declarado definitivo.
 - Material original para contraste: `07-MAESTROS/` contiene las fuentes largas; `90-ARCHIVO-HISTORICO/` contiene versiones antiguas (no prevalecen).
 - 25 novelas fan traducidas: [[05-CANON-DXD/Indice-25-volumenes]]; opcionalmente buscar texto del volumen dentro de `08-REFERENCIAS-VOLUMENES/` tras importar el paquete de textos.

@@ -16,7 +16,7 @@ tags: [poder, costes]
 | Arma sobrenatural o legendaria | Coste creciente según peso conceptual: molestias → dolor progresivo |
 | Tesoro excepcional | Daño físico-espiritual que puede ser devastador |
 | Despliegue masivo (armas múltiples, sostenidas, alto peso conceptual) | Sobrecarga acumulativa, daños físicos y espirituales potencialmente devastadores; secuelas visibles tarde o temprano |
-| Acceso prestado a otra portadora (Asia, LN 2) | Coste físico y espiritual **real** para ella: tolerable con C/B, acumulativo con portales en exceso, armadura y uso sostenido. No alivia el coste de Kaito ([[03-PODERES/Artefacto-de-acceso-compartido]], 27/10/2026) |
+| Acceso prestado a otra portadora (Asia, LN 2) | Coste físico y espiritual **real** para ella: tolerable con C/B, acumulativo con portales en exceso, armadura y uso sostenido. **29/10:** en LN 2 el resultado es agotamiento temporal y heridas menores recuperables, sin lesión grave; conserva Twilight Healing en el tramo final. No alivia el coste de Kaito ([[03-PODERES/Artefacto-de-acceso-compartido]], 27/10/2026) |
 | Ea forzada | Casi con certeza destruiría cuerpo/espíritu salvo ayuda extraordinaria conjunta (maestro v6 §1.4, D72; ver [[03-PODERES/Ea-y-Enkidu]]) |
 
 **[AU — AUTOR]** Kaito ha desarrollado tolerancia al dolor extrema; controla expresiones y emplea ironía para que enemigos ignoren su daño. **No** equivale a resistencia biológica ilimitada ni regeneración. Soportar el dolor no evita lesiones ni deterioro de cuerpo y alma. Si una extremidad pierde fuerza, la limitación no se resuelve con sonreír.

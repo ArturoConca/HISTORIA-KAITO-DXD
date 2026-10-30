@@ -74,3 +74,34 @@ Cada actualización controlada anota aquí qué se tocó, por qué y dónde est�
 
 - Lista §8 de la nota de confirmaciones (forma del accesorio y del objeto curativo, número de portales/armas, armadura, impronta, diálogos/capítulos/POV, alcance del alivio, valoración posterior del grupo Gremory).
 - R1–R6 de la misma nota: dulces y detección de portales, gestos de Asia, C2 acotado, fuerza de clase media, archivos citados que no existen, cotejo del papel canónico de Asia en el Rating Game (`Texto-Vol-02`, p. PDF 65–104).
+
+## 29/10/2026 — LN 2: Rating Game sin narrar, omakes, grabación reservada y regreso de Kaito
+
+**Copia previa (todos los archivos versionados):** `90-ARCHIVO-HISTORICO/RESPALDO-PRE-LN2-OMAKES-2026-10-29/vault-tracked.tar` (fuera de Git).
+
+**Fuente:** `~/Descargas/HISTORIA_KAITO_DXD_ACTUALIZACION_APROBADA_LN2_OMAKES_2026-10-29.md` (aprobado por el autor; fuera de la bóveda). Se contrastó con dos informes críticos de Claude (`~/Descargas/INFORME-CRITICO-KAITO-LN1-LN2-CLAUDE.md` e `INFORME-SEGUNDA-RONDA-KAITO-LN2-OMAKES.md`). Sus propuestas no aprobadas se registran como tales.
+
+### Notas nuevas
+
+- [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]]: registro de autoridad (sin número D). Prevalece sobre la nota del 27/10 en lo que corrige.
+- [[04-TRAMA/Omakes-LN2-Esquemas]]: los dos omakes como **esquemas editoriales**, no prosa.
+
+### Notas actualizadas (texto previo conservado salvo frases superadas)
+
+- [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]: **solo** un aviso de supersesión al principio; el cuerpo histórico queda intacto. La adenda literal de `07-MAESTROS/` no se toca.
+- [[03-PODERES/Artefacto-de-acceso-compartido]]: delegación temporal sin tercer portador, cierre de seguridad e inactividad sin fuga (en principio), estado de Asia, exposición en el Game, último «campesino», función del segundo objeto y propuestas no aprobadas.
+- [[03-PODERES/Boveda-arquitectura]], [[03-PODERES/Boveda-costes]], [[03-PODERES/Sigilo-y-deteccion]] (sección de grabación reservada) y [[03-PODERES/Sanacion-y-limites]].
+- [[02-PERSONAJES/Asia-Argento]] (cotejo R6 resuelto; «algo malherida» y «sigue curándose» sustituidos), [[02-PERSONAJES/Rias-Gremory]], [[02-PERSONAJES/P-Kaito]] y [[02-PERSONAJES/Kuroka]].
+- [[04-TRAMA/Cronologia-inicial]] (puntos 8, 8a, 8b, 9) y [[04-TRAMA/Actos-y-revelaciones]].
+- `10-PLANIFICACION/`:
+  - E046 y E047 y nota de mantenimiento de [[10-PLANIFICACION/Cronologia-Detallada]].
+  - MG09 y tabla de rastreo de [[10-PLANIFICACION/Mapa-Cronologico-General]].
+  - Fila nueva de conocimiento en [[10-PLANIFICACION/Mapa-Causal-y-Revelaciones]].
+  - Nota en [[10-PLANIFICACION/Indice-planificacion]].
+  - **IDs E conservados; 96 filas originales sin cambios; sin IDs nuevos.**
+- [[05-CANON-DXD/Asia-evidencias-LN01-LN06]]: filas de LN 2 y LN 5 (páginas PDF de TDS).
+- Índices: [[00 - INICIO]], [[00-INICIO/Indice-para-Claude]], [[00-INICIO/Mapa-de-consulta]], [[01-DECISIONES/Indice-decisiones]].
+
+### Pendiente (no decidido)
+
+- Lista §10 de la nota del 29/10: misión de Kaito durante su ausencia, método de edición del vídeo y filtraciones, custodia del artefacto y última activación, parámetros del cierre y revocación, causa de la impronta, grado de deterioro de Kaito, qué vio Grayfia, preguntas de la familia Gremory, y diálogos, capítulos y POV.

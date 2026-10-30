@@ -28,6 +28,15 @@ Detalle y matices en [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
 - **Riser:** se queda en el club, escucha todo, ignora a Riser (ni insulto ni reto) y, cuando se va, ironiza ante Rias sobre su falta de libertad.
 - **Libertad y ayuda:** cree que la libertad se conquista con decisiones propias y teme crear dependencia. Es una **proyección** de su biografía, no una moraleja cierta; Rias puede rebatirla y Kaito quedarse sin respuesta. Coherente con su arco futuro de aprender a pedir ayuda.
 - **Artefacto para Asia:** se lo presta conociendo su función; subestima su compatibilidad. **No** asiste al Rating Game. Después lo recupera y le da un objeto curativo distinto ([[03-PODERES/Artefacto-de-acceso-compartido]]).
+
+## LN 2: ausencia y regreso — [AU — AUTOR, 29/10/2026]
+
+Fuente: [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]].
+
+- **Ausencia:** no participa, no presencia y no supervisa el Game. Pasa unos doce días **fuera de Kuoh** con asuntos propios. Dirección aceptada, **no sucesos cerrados**: una pista médica sobre su deterioro (sin cura milagrosa ni gran laboratorio nuevo), una conversación breve con Kuroka sobre la promesa de proteger a Shirone y momentos de vida cotidiana. **[ABIERTO]** Destino, fuente de la pista, duración real y si nota resonancia cuando Asia usa el artefacto.
+- **Regreso:** vuelve **después** de que Issei derrota a Riser (propuesta temporal: al día siguiente). Viene a pedir otra sesión de Twilight Healing y puede posponerla por preocuparse por Asia. Puede llegar **más deteriorado** tras la falta de sesiones; grado **[ABIERTO]**, sin empeoramiento súbito.
+- **Disculpa:** descubre cuánto usó Asia el artefacto y reconoce haber subestimado su voluntad y compatibilidad. Frase de guía: «Subestimé tu fuerza, Asia Argento». Lo retira y le da un segundo objeto distinto (energía y descanso) como disculpa indirecta, no como pago.
+- **Contradicción deliberada:** llega tarde al asesinato de Issei, a la muerte de Asia, y no asiste al Game, mientras critica la oportunidad de Rias. Es una grieta de carácter, no un argumento sin respuesta. Rias, ya libre gracias a la ayuda de Issei, puede desafiarlo.
 - **P-Kaito ≠ O-Kaito:** nadie los confunde como identidad pública del mismo ser; no anticipar el arco del original.
 
 - **Futuro:** rescata supervivientes, enfrenta al verdadero O-Kaito y aprende a pedir ayuda. Decisiones de final en [[01-DECISIONES/Indice-decisiones]].

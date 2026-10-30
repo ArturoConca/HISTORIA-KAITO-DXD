@@ -14,9 +14,11 @@ tags: [cronologia, acto1]
 
 6. **Cierre de LN 1 [AU — AUTOR, 27/10/2026]**: Kaito llega tras la reencarnación de Asia por Rias; encuentro tenso con el grupo Gremory (puñetazo de Issei detenido; Kiba y el guantelete, ajustables).
 7. **Transición en Kuoh [AU — AUTOR]**: Rias y Sona no encuentran nada verificable; Koneko vigila a Kaito; dulces de la Bóveda; rastro tenue del olor de Kuroka. Interludio breve. Primera curación de Asia, pagada con un tesoro.
-8. **LN 2 [AU — AUTOR sobre canon]**: Kaito presencia la visita de Riser al club; ironiza ante Rias tras su marcha; presta a Asia el artefacto de acceso. **No** asiste al Rating Game; Issei sigue siendo decisivo.
-9. **Tras el Rating Game [AU — AUTOR, estructura aprobada]**: reprimenda de Rias, sorpresa técnica de Kaito, «campesino», recuperación del artefacto y objeto curativo distinto; la sesión de Kaito se pospone.
+8. **LN 2 [AU — AUTOR sobre canon]**: Kaito presencia la visita de Riser al club; ironiza ante Rias tras su marcha; presta a Asia el artefacto de acceso. Rias autoriza su uso básico en el entrenamiento. **No** asiste al Rating Game; Issei sigue siendo decisivo.
+8a. **Ausencia de Kaito [AU — AUTOR, 29/10]**: durante el entrenamiento, el Game y los días siguientes (unos doce días) está **fuera de Kuoh** con asuntos propios. La misión concreta está **[ABIERTO]**.
+8b. **Rating Game y compromiso [ANCLA DXD · TDS + AU]**: Game nocturno; Rias pierde y se rinde (LN2 p. 103). Issei duerme unos dos días y despierta durante la ceremonia; vence a Riser ese día (p. 105–119). **No se narra completo** en los capítulos principales; hay **dos omakes** al cierre de capítulos distintos ([[04-TRAMA/Omakes-LN2-Esquemas]]): Asia y la Bóveda, y los Maou ante la grabación, que Sirzechs reserva.
+9. **Regreso de Kaito [AU — AUTOR, actualizado 29/10]**: después de la liberación de Rias (propuesta: al día siguiente). Asia está prácticamente recuperada. Reprimenda de Rias por coste mal explicado y riesgo subestimado. Sorpresa de Kaito («Subestimé tu fuerza, Asia Argento», guía). Último «campesino» y recuperación del artefacto. Objeto distinto de energía y descanso. La sesión de Kaito puede posponerse.
 
-Los puntos 6–9 son decisiones del autor; la **división en capítulos** sigue abierta. Fuente: [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]].
+Los puntos 6–9 son decisiones del autor; la **división en capítulos** sigue abierta. Fuentes: [[01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] y [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] (prevalece en lo que corrige).
 
 **Advertencia:** la distribución por números se basa en **desarrollo editorial sugerido**, no en decisión fija de autor. No trasladar fechas o sucesos de forma automática de los borradores antiguos. El orden de contactos D56/D86 sí es autor confirmado.

@@ -747,6 +747,13 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E044
 - **Conocen la verdad:** Participantes del arco conocen el conflicto; papel y conocimiento de P PENDIENTES.
 - **Oculto al lector / revelación:** No inferir intervención de P de su presencia en la novela.
 - **Actualización AUTOR 27/10/2026 — papel de P fijado:** presencia la visita de Riser al club (canon: Vol. 2, p. PDF 29–35) y habla solo tras su marcha; presta a Asia el [[../03-PODERES/Artefacto-de-acceso-compartido|artefacto de acceso compartido]]; **no** asiste al Rating Game ni lo observa; Asia contribuye con coste y heridas; Issei sigue decisivo. Después: reprimenda, recuperación del artefacto y objeto curativo distinto (pasos 4–7). La celda «papel de P PENDIENTE» se conserva como fila original; lo pendiente ahora es solo lo de la lista §8 de la fuente. Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §4–6.
+- **Actualización AUTOR 29/10/2026 (prevalece sobre «coste y heridas» del punto anterior):**
+  - **Secuencia [ANCLA DXD · TDS]:** Game nocturno hasta el amanecer (LN2 p. 64, 68). Asia conserva Twilight Healing y la Reina de Riser la inmoviliza (p. 101); Rias se rinde (p. 103). Issei duerme unos dos días, despierta durante la ceremonia y vence a Riser ese día (p. 105–119).
+  - **AU:** P está **fuera de Kuoh** unos doce días; su misión está [ABIERTO]. Asia termina con **agotamiento temporal y heridas menores recuperables**. El Game **no se narra completo**: hay dos omakes ([[../04-TRAMA/Omakes-LN2-Esquemas|esquemas]]).
+  - **Grabación:** Sirzechs **reserva** la secuencia de Asia en la copia pública; él y Ajuka conservan el íntegro.
+  - **Regreso de P:** tras la liberación de Rias (propuesta: al día siguiente). Asia está prácticamente recuperada. Reprimenda por coste mal explicado. Retirada del artefacto y objeto de energía y descanso.
+  - **Conocen:** testigos en directo y Maou del omake ven la anomalía, sin identificar fuente ni prestador. Sona y Azazel ven solo la versión pública editada (LN5 p. 155, 58).
+  - **Sin IDs nuevos.** Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]].
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045|E045]] · [[Cronologia-Detallada#E047|E047]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -763,6 +770,7 @@ Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E045
 - **Conocen la verdad:** P y Kuroka conocen el encargo; Koneko y Rias no.
 - **Oculto al lector / revelación:** Cómo se conocieron y compatibilidad con LN 5 PENDIENTES; no resolver C2 con escena inventada.
 - **Actualización AUTOR 27/10/2026:** la promesa de velar por Shirone ya existe **antes del final de LN 1**, y P visita discretamente a Kuroka entre LN 1 y LN 2. Esto acota la ventana de esta fila («antes de LN 3») sin contradecirla. Primer encuentro y encaje con LN 5 siguen PENDIENTES (C2). Fuente: [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]] §2–3, R3.
+- **Actualización AUTOR 29/10/2026 (dirección, no suceso):** durante la ausencia de P en el arco de Riser puede haber una conversación breve con Kuroka sobre la promesa y su ausencia de Kuoh. Contenido y momento [ABIERTO]; C2 sigue PENDIENTE. Fuente: [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] §7.
 
 Navegación por número (no implica orden estricto): [[Cronologia-Detallada#E046|E046]] · [[Cronologia-Detallada#E048|E048]] · [[Mapa-Cronologico-General#Rastreo por decisiones y acontecimientos|Localizar mapas]]
 
@@ -1556,3 +1564,5 @@ No se reparan las filas para hacerlas coherentes. Véase el desarrollo original 
 Los ocho valores por fila se copiaron de la fuente sin cambios. Si cambia una decisión, consultar el índice de rastreo del mapa general, buscar su D y los E afectados en ambos mapas y volver a contrastar con la fuente. No actualizar una representación como si bastara para aprobar cambios de continuidad. Esta vista registra **96 IDs únicos, 12 etapas y 96 filas originales**, sin añadir acontecimientos.
 
 **27/10/2026:** anotaciones «Actualización AUTOR» en E044, E045, E046, E047, E050 y en C2, a partir de [[../01-DECISIONES/Confirmaciones-27-10-2026-LN1-LN2]]. Los sucesos nuevos de LN 1–2 se registran dentro de E045/E046, **sin IDs nuevos**; las filas originales no cambian.
+
+**29/10/2026:** anotaciones «Actualización AUTOR 29/10/2026» en E046 y E047, a partir de [[../01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]]. Sin IDs nuevos; 96 filas originales intactas.

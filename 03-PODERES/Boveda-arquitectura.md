@@ -15,6 +15,7 @@ tags: [poder, boveda]
 - **Inactiva no se nota; activa sí puede notarse:** sin portales abiertos Kaito pasa por humano corriente; abrir portales produce una manifestación sobrenatural potencialmente detectable (AU — AUTOR, 25/10/2026).
 - La Bóveda es **inerte** y no tiene voz personal. La aparición excepcional de Enkidu no autoriza a describir todo el sistema como consciente.
 - **[AU — AUTOR, 27/10/2026] Acceso prestado:** un objeto pequeño puede prestar a otra persona (Asia, LN 2) una capacidad **limitada** de portales: armas C/B, armadura parcial, sin Ea ni Enkidu. La portadora **paga** el coste. La pseudopersonalidad arrogante no implica conciencia de la Bóveda. Ver [[03-PODERES/Artefacto-de-acceso-compartido]].
+- **[AU — AUTOR, 29/10/2026] Naturaleza del acceso prestado:** es una **delegación temporal y limitada del acceso de P-Kaito**, **no** un tercer portador. Depende del caudal compartido P/O (D43, D72). **En principio**, inactivo no filtra energía y tiene un cierre de seguridad. Sus activaciones son tan detectables como cualquier portal, pero **no** hay una firma universal que identifique al prestador. Fuente: [[01-DECISIONES/Confirmaciones-29-10-2026-LN2-Omakes-Video-Reservado]] §8.
 - **[AU — AUTOR, 27/10/2026]** La Bóveda contiene dulces excepcionales y numerosos tesoros medicinales (adaptación AU). Los medicinales curan heridas comunes, no el deterioro espiritual de Kaito.
 - Extracción de bienes comunes: [[03-PODERES/Boveda-costes]].
 - Firmas y vigilancia: [[03-PODERES/Sigilo-y-deteccion]].
