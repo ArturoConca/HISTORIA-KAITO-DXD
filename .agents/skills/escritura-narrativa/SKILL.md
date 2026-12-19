@@ -4,7 +4,7 @@ description: Manual editorial prioritario para escribir, continuar, revisar o co
 ---
 
 # Manual editorial de escritura narrativa y control de vicios de IA
-Versión 1.0 — 14 de diciembre de 2026
+Versión 1.1 — 18 de diciembre de 2026
 Estado: obligatorio para producción narrativa del proyecto.
 
 ## 1. Autoridad y alcance
@@ -166,3 +166,49 @@ Si se detecta un fallo crítico, revisar antes de entregar. No inventar una punt
 Este documento es una guía viva. Incorporar futuras correcciones del autor como reglas verificables, con ejemplos y alcance. Evitar duplicar reglas o crear vetos indiscriminados. Al revisar capítulos, identificar patrones acumulativos y no juzgar expresiones aisladas. Las observaciones comunitarias son señales cualitativas, no pruebas de que una expresión identifique por sí sola a una IA.
 
 Referencias de contexto: la discusión previa del autor con ChatGPT del 14/12/2026 y el estudio de Doshi y Hauser, Science Advances (2024), sobre creatividad individual y diversidad colectiva con asistencia de IA: https://pubmed.ncbi.nlm.nih.gov/38996021/. Las reglas y ejemplos son una síntesis editorial propia, no transcripciones ni resultados experimentales de GPT-6.2.
+
+## 14. Diálogos integrados, reserva de Kaito y representación de la Bóveda (18/12/2026)
+
+Corrección del autor tras la prueba de omake en Roma y en el campo. Amplía las secciones 3, 5, 7 y 8; es obligatoria también en escenas breves. No establece capacidades nuevas de la Bóveda ni modifica la cronología.
+
+### Diálogo y arquitectura de párrafos
+
+- Evitar el efecto ping-pong: cadenas de preguntas y respuestas demasiado cortas, monosílabos, réplicas simétricas o ingeniosas por sistema. Un intercambio breve puede funcionar; el problema es convertirlo en la cadencia dominante.
+- Integrar narración dentro de los párrafos de diálogo: acciones simultáneas, percepciones, pausas motivadas, pensamientos acordes con el punto de vista y detalles del entorno. No limitarse a alternar bloques de diálogo y narración, ni añadir una acotación mecánica después de cada intervención.
+- Permitir intervenciones de varias oraciones que desarrollen una idea; alternarlas con respuestas cortas cuando el tema y la personalidad lo pidan. Dejar que los personajes continúen sus actividades, cambien de tema o no respondan de inmediato.
+- Respetar la puntuación española de la raya de diálogo y mantener claro quién habla. Evitar cuotas rígidas de longitud, gestos de relleno y explicaciones redundantes del subtexto.
+- En la revisión final, leer conversaciones completas en voz mental: si todas tienen idéntica cadencia o se pueden reducir a pregunta-respuesta-pregunta-respuesta, reconstruir el intercambio y su actividad física, conservando su intención.
+
+### Kaito y la confianza
+
+- Su reserva no equivale a incapacidad para sostener conversaciones, hostilidad ni sarcasmo permanente. Puede iniciar temas, desarrollar opiniones, recordar experiencias, hablar de lo que disfruta y discrepar sin recurrir a monosílabos.
+- Con Kuroka, cuando la etapa de la relación lo permita, la confianza debe reflejarse en una conversación más natural y flexible que con desconocidos o con el club. No convertirlo en alguien súbitamente efusivo ni justificar cada respuesta seca como broma romántica.
+- Kuroka conserva iniciativa, intereses y actividades propias. No reducir sus intervenciones a provocar, admirar o interrogar a Kaito.
+
+### Bóveda: presencia visual y moderación
+
+- Conservar la identidad visual de la tesorería cuando se manifieste: portales dorados, ondulaciones luminosas y objetos que emergen de ellos. Variar la descripción según el punto de vista y la importancia del momento; evitar tanto la fórmula repetida «sacó X de la Bóveda» como la ornamentación excesiva de cada apertura. Respetar la activación por voluntad, sin introducir gestos obligatorios.
+- No usar la Bóveda como inventario de videojuego ni como solución automática a cualquier inconveniente cotidiano. Elegir usos concretos que aporten a la escena; dejar espacio para comprar, buscar, preparar, improvisar y disfrutar de las cosas ordinarias.
+- Los tesoros mundanos pueden incluir objetos distintos de armas (joyas, tejidos, utensilios y otros bienes compatibles con el canon). La abundancia no equivale a disponibilidad inmediata e ilimitada de cualquier objeto imaginable. No fijar nuevas reglas de acceso, conservación de alimentos, reposición o cantidades sin autorización del autor.
+- Kaito puede regalar objetos sin preocuparse demasiado por su valor económico, pero no hacer de ello una exhibición recurrente ni entregar grandes cantidades gratuitamente por defecto. Los personajes familiarizados con la Bóveda no deben maravillarse ante cada uso.
+- Los omakes humorísticos permiten exageración puntual si el autor la desea; no convertirla en precedente de poder ni en inventario canónico.
+- Mantener los límites y costes ya establecidos; estas pautas regulan la representación literaria, no cambian el sistema de poderes.
+
+### Ejemplo de calibración (no canónico)
+
+Débil por acumulación:
+—¿Tenemos vasos?
+—No.
+—¿Puedes sacar uno?
+—Claro.
+Kaito sacó una copa de la Bóveda.
+—¿Y platos?
+—También.
+
+Alternativa:
+—Juraría que los guardé junto a las botellas. —Kuroka apartó el pan y volvió a revisar la bolsa—. Aunque con las prisas que tenías por salir de la tienda, quizá los dejé en el mostrador.
+—Llevábamos cuarenta minutos esperando a que eligieras los zapatos. Al final compraste los primeros que te probaste.
+Una ondulación dorada apareció junto a Kaito. Recogió la copa que sobresalía del portal y se la ofreció.
+—Para la próxima busca una que pueda dejar sobre el césped —dijo ella, examinando el delicado pie de plata.
+
+La alternativa integra actividad, voz y descripción del portal; no obliga a alargar cada diálogo ni a manifestar la Bóveda en situaciones semejantes.
