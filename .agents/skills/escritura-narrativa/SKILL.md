@@ -4,7 +4,7 @@ description: Manual editorial prioritario para escribir, continuar, revisar o co
 ---
 
 # Manual editorial de escritura narrativa y control de vicios de IA
-Versión 1.1 — 18 de diciembre de 2026
+Versión 1.2 — 26 de diciembre de 2026
 Estado: obligatorio para producción narrativa del proyecto.
 
 ## 1. Autoridad y alcance
@@ -212,3 +212,49 @@ Una ondulación dorada apareció junto a Kaito. Recogió la copa que sobresalía
 —Para la próxima busca una que pueda dejar sobre el césped —dijo ella, examinando el delicado pie de plata.
 
 La alternativa integra actividad, voz y descripción del portal; no obliga a alargar cada diálogo ni a manifestar la Bóveda en situaciones semejantes.
+
+## 15. Correcciones de prosa posteriores a la versión 1.1 (21–26/12/2026)
+
+Refuerza las secciones 3–12 a partir de las observaciones del autor en las escenas recientes, especialmente la intervención frente a Kokabiel. Las reglas operativas y los ejemplos de esta sección concretan esas correcciones; no son cambios de trama, poderes, relaciones ni canon. Los ejemplos son ilustrativos y no canónicos.
+
+### 15.1. Comparaciones que atribuyen actitudes y falsa profundidad
+
+- Vigilar la acumulación de «como si», «como quien», «con la calma de alguien que…», «con la seguridad de quien…» y construcciones equivalentes. No usarlas como atajo para atribuir arrogancia, indiferencia, superioridad, cansancio o misterio a Kaito.
+- Evitar comparaciones que inventan una situación imaginaria para explicar una actitud ya visible, como «como si entrara tarde a una conversación que ya lo había aburrido». La comparación añade una interpretación ajena a la acción y puede convertir una indicación del autor en un comentario gratuito del narrador.
+- No sustituir automáticamente esas fórmulas por adjetivos, metáforas o sinónimos. Una comparación concreta que realmente aclare una percepción, un movimiento o una voz sigue siendo válida.
+- No construir solemnidad mediante «No era… Era…», «No por… No por…», «No hizo falta…», enumeraciones enfáticas, frases aisladas o remates sentenciosos repetidos. Comprobar el efecto acumulado, incluso si cada oración funciona aisladamente.
+
+### 15.2. Representar la intención del autor sin trasladarla a la prosa
+
+- Una indicación sobre tono, emoción, actitud, ritmo, grado de poder o finalidad de una escena es una directriz de composición, no una frase que deba aparecer en el relato.
+- Antes de redactar, traducir internamente la intención a decisiones observables, acciones, organización espacial, diálogo y percepción propios de la perspectiva acordada. No repetir la indicación con negaciones explicativas ni paráfrasis adornadas.
+- Si el autor especifica una acción o una frase que sí debe ocurrir, conservarla según lo pedido; distinguir ese requisito concreto de una descripción orientativa del efecto buscado.
+- Si Kaito debe parecer seguro durante un combate, la selección de sus respuestas, el ritmo de intervención y las consecuencias de sus acciones pueden transmitirlo. No es necesario que el narrador proclame su superioridad, que los espectadores la expliquen o que el adversario pierda competencia para confirmarla.
+- Ejemplo débil: «Caminó hacia el campo como si entrara tarde a una conversación que ya lo había aburrido». Alternativa ilustrativa: «Kaito cruzó la barrera. A su alrededor se abrieron los primeros portales dorados; las armas interceptaron las lanzas antes de que alcanzaran al grupo». Adaptar siempre a las posiciones y capacidades vigentes; no reutilizar la alternativa como plantilla.
+
+### 15.3. Gestos automáticos y reserva de Kaito
+
+- Eliminar el uso de las manos en los bolsillos como pose recurrente por defecto de Kaito. Solo recurrir a ese gesto si cumple una función específica de la situación, sin convertirlo en signo universal de calma o arrogancia.
+- Revisar asimismo «no dije nada», «no respondió», brazos cruzados, suspiros, miradas de reojo, sonrisas leves y otros gestos comodín. La reserva se expresa mediante decisiones sobre cuándo intervenir, qué compartir y cuánto desarrollar una conversación; no mediante una acotación repetida.
+- No compensar la eliminación de una muletilla sustituyéndola por otra pose constante. Permitir que los personajes manipulen objetos, cambien de posición, sigan con sus tareas o sencillamente hablen sin gesto añadido.
+- Kaito no es permanentemente sarcástico, cortante, insolente ni indiferente. Su grado de respeto, confianza y franqueza depende del interlocutor, el contexto y la etapa de la historia. Una relación de autoridad o una diferencia de criterio no convierte automáticamente a los demás personajes en autoritarios ni obliga a Kaito a desafiarlos.
+- Preservar las voces y decisiones de los secundarios. No reducir sus reacciones a asombro, miedo, preguntas sobre Kaito, aprobación o rechazo, ni hacerlos actuar en contra de sus intereses para facilitar una escena.
+
+### 15.4. Pensamientos, perspectiva y justificaciones
+
+- No utilizar la introspección como comentario editorial que explica lo que acaba de mostrar la acción. Evitar pensamientos genéricos de falsa profundidad sobre soledad, confianza, fortaleza, cargar con todo o pertenecer a un lugar cuando no nacen de la situación concreta.
+- No encadenar gesto, pensamiento explicativo, interpretación del narrador y conclusión emocional. Conservar la información interior que aporte una percepción, duda, cálculo, memoria, contradicción o decisión nueva.
+- La voz interior de Kaito debe pertenecer a la experiencia y conocimiento de la variante y momento narrados, no a un protagonista genérico ni a un narrador que sabe cómo terminará la historia.
+- No inventar una limitación, una capacidad, un conocimiento privado o una reacción psicológica para justificar una frase. Verificar las reglas existentes y quién conoce cada dato antes de redactar; resolver las incertidumbres según la sección 1.
+
+### 15.5. Diálogo integrado y revisión transversal
+
+- Reforzar la sección 14: un personaje reservado puede desarrollar una opinión sin perder su personalidad. Evitar cadenas de monosílabos, respuestas sentenciosas, sarcasmo simétrico y alternancia mecánica de una línea de diálogo con una línea de narración.
+- Integrar acciones relevantes, percepciones, pensamientos y diálogo dentro de párrafos orgánicos cuando corresponda a la perspectiva y a la puntuación española. No añadir relleno descriptivo para alcanzar una longitud artificial.
+- En la revisión editorial previa a entregar, comprobar la escena completa y, si están disponibles, escenas o capítulos próximos: detectar repetición de estructuras, poses, comparaciones, ritmos de diálogo y cierres, aunque se hayan cambiado los sustantivos o los verbos.
+- Preguntar internamente: ¿se está representando lo que el autor pidió o se le está repitiendo al lector? ¿La comparación añade una percepción concreta o etiqueta la actitud? ¿El gesto es necesario? ¿Los pensamientos aportan algo nuevo? ¿Cada personaje conserva iniciativa y conocimientos propios? ¿La coreografía demuestra por sí misma el efecto buscado?
+- Si aparece un patrón, reconstruir el pasaje manteniendo la intención, la causalidad y el canon. No aplicar vetos mecánicos ni adjuntar esta auditoría a la narración salvo petición del autor.
+
+### Registro de versión
+
+- 1.2 (26/12/2026): incorpora las correcciones posteriores a la versión 1.1 recuperadas de las conversaciones sobre los gestos de Kaito y la escena de Kokabiel (21 y 24/12, hora de Perú). Refuerza el control de comparaciones interpretativas, traslado literal de instrucciones, poses automáticas, introspección redundante, voces y revisión entre escenas. No modifica el canon.
